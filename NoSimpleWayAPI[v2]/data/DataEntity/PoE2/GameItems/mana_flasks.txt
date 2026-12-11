@@ -124,3 +124,16 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Anemic Flask"
+	[tag]"name RU"		[value]"Флакон анемии"
+
+	[tag]"icon path"	[value]"Ultimate_Mana_Flask_inventory_icon"
+	[tag]"base class"	[value]"Mana Flasks"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"

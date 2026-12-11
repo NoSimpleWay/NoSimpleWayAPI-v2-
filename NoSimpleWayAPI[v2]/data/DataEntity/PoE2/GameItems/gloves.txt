@@ -187,6 +187,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -217,6 +221,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -967,6 +975,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -994,6 +1006,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1420,6 +1436,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1450,6 +1470,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -2066,6 +2090,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -2783,6 +2811,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -3310,6 +3342,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Evasion/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 

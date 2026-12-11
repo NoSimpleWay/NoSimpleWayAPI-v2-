@@ -272,6 +272,9 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Introduced: The last of the druids"
 	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	[tag]"usability"	[value]"Unpopular"
 	[tag]"drop source"	[value]"Global drop"
 
@@ -295,6 +298,9 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	[tag]"item tag"		[value]"Introduced: The last of the druids"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 	
 	[tag]"usability"	[value]"Unpopular"
 	[tag]"drop source"	[value]"Global drop"
@@ -321,6 +327,9 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"usability"	[value]"Unpopular"
 	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
@@ -605,6 +614,60 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	[tag]"item tag"		[value]"Introduced: The last of the druids"
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	[tag]"item tag"		[value]"Hidden item"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Roaring Talisman"
+	[tag]"name RU"		[value]"Ревущий талисман"
+
+	[tag]"icon path"	[value]"UndefinedTalisman"
+	[tag]"base class"	[value]"Talismans"
+
+	
+
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	[tag]"item tag"		[value]"Hidden item"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Condemned Talisman"
+	[tag]"name RU"		[value]"Обречённый талисман"
+
+	[tag]"icon path"	[value]"UndefinedTalisman"
+	[tag]"base class"	[value]"Talismans"
+
+	
+
 	
 	[tag]"usability"	[value]"Unpopular"
 	[tag]"drop source"	[value]"Global drop"

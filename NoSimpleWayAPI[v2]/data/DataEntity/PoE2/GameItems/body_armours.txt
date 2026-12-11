@@ -288,6 +288,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"worth"		[value]"Trash"
 
@@ -313,6 +316,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"worth"		[value]"Trash"
 	
@@ -338,6 +344,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"worth"		[value]"Trash"
 
@@ -1353,6 +1362,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 	
@@ -1383,6 +1395,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -1409,6 +1424,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 	
@@ -1572,6 +1590,34 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"name EN"		[value]"Armoured Vest"
 	[tag]"name RU"		[value]"Бронированный жилет"
+
+	[tag]"icon path"	[value]"LeatherVest"
+	[tag]"base class"	[value]"Body Armours"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+
+
+	[tag]"base evasion min"	[value]"406"
+	[tag]"base evasion max"	[value]"406"
+	
+	[tag]"item tag"		[value]"Always unique"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Adorned Coat"
+	
+	[tag]"usability"	[value]"Unique"
+	[tag]"drop source"	[value]"Global drop"
+		
+	[tag]"worth"		[value]"Trash"
+	
+#Hyrri's Ire
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Adorned Coat"
+	[tag]"name RU"		[value]"<Adorned Coat>"
 
 	[tag]"icon path"	[value]"LeatherVest"
 	[tag]"base class"	[value]"Body Armours"
@@ -2380,6 +2426,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 	
@@ -2410,6 +2459,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -2438,6 +2490,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -2749,11 +2804,49 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"			[value]"Always unique"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Scholar's Raiment"
+	
 	[tag]"base tier"	[value]"Best"
 	[tag]"base family"	[value]"Basic"
 	[tag]"DAE tier"		[value]"Default"
 		
 	[tag]"worth"		[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Scholar's Raiment"
+	[tag]"name RU"		[value]"<Scholar's Raiment>"
+
+	[tag]"icon path"	[value]"TatteredRobe"
+	[tag]"base class"	[value]"Body Armours"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+
+
+	[tag]"base energy shield min"	[value]"117"
+	[tag]"base energy shield max"	[value]"117"
+	
+	[tag]"item tag"			[value]"Always unique"
+	
+	[tag]"base tier"	[value]"Best"
+	[tag]"base family"	[value]"Basic"
+	[tag]"DAE tier"		[value]"Default"
+		
+	[tag]"worth"		[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 ADD_NEW_DATA_ENTITY
@@ -3076,6 +3169,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"	
 
@@ -3103,6 +3199,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 	
@@ -3130,6 +3229,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"	
 
@@ -3189,6 +3291,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Popular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 		
 	[tag]"worth"		[value]"Trash"	
 
@@ -4175,6 +4281,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -4205,6 +4314,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -4232,6 +4344,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -5260,6 +5375,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Evasion/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -5289,6 +5407,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Evasion/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 
@@ -5316,6 +5437,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"	[value]"Evasion/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 		
 	[tag]"worth"		[value]"Trash"
 

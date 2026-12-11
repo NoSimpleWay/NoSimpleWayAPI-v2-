@@ -311,6 +311,9 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"worth"	[value]"Trash"
 
@@ -338,6 +341,9 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"usability"		[value]"Popular"
 	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"worth"	[value]"Trash"
 
@@ -533,6 +539,119 @@ ADD_NEW_DATA_ENTITY
 	[tag]"drop source"		[value]"Global drop"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Lumen Mace"
+	[tag]"name RU"	[value]"Светящаяся булава"
+
+	[tag]"icon path"	[value]"LumenMace"
+	[tag]"base class"	[value]"One Hand Maces"
+
+	[tag]"item tag"	[value]"World drop"
+	[tag]"UNDEFINED[Physical Damage]"	[value]"60-73"
+	[tag]"UNDEFINED[Critical Hit Chance]"	[value]"5%"
+	[tag]"UNDEFINED[Attacks per Second]"	[value]"1.4"
+	[tag]"UNDEFINED[Weapon Range]"	[value]"1.1"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 79, 212 Str"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+
+	[tag]"worth"	[value]"Trash"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Execratus Hammer"
+	[tag]"name RU"	[value]"Булава презрения"
+
+	[tag]"icon path"	[value]"ExecratusHammer"
+	[tag]"base class"	[value]"One Hand Maces"
+
+	[tag]"item tag"	[value]"World drop"
+	[tag]"UNDEFINED[Physical Damage]"	[value]"60-73"
+	[tag]"UNDEFINED[Critical Hit Chance]"	[value]"5%"
+	[tag]"UNDEFINED[Attacks per Second]"	[value]"1.4"
+	[tag]"UNDEFINED[Weapon Range]"	[value]"1.1"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 79, 212 Str"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+
+	[tag]"worth"	[value]"Trash"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Torment Club"
+	[tag]"name RU"	[value]"Булава мучений"
+
+	[tag]"icon path"	[value]"TormentClub"
+	[tag]"base class"	[value]"One Hand Maces"
+
+	[tag]"item tag"	[value]"World drop"
+	[tag]"UNDEFINED[Physical Damage]"	[value]"60-73"
+	[tag]"UNDEFINED[Critical Hit Chance]"	[value]"5%"
+	[tag]"UNDEFINED[Attacks per Second]"	[value]"1.4"
+	[tag]"UNDEFINED[Weapon Range]"	[value]"1.1"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 79, 212 Str"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+
+	[tag]"worth"	[value]"Trash"
+
+
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Marching Mace"
+	[tag]"name RU"	[value]"Маршевая булава"
+
+	[tag]"icon path"	[value]"TormentClub"
+	[tag]"base class"	[value]"One Hand Maces"
+
+	[tag]"item tag"	[value]"World drop"
+	[tag]"UNDEFINED[Physical Damage]"	[value]"60-73"
+	[tag]"UNDEFINED[Critical Hit Chance]"	[value]"5%"
+	[tag]"UNDEFINED[Attacks per Second]"	[value]"1.4"
+	[tag]"UNDEFINED[Weapon Range]"	[value]"1.1"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 79, 212 Str"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+
+	[tag]"worth"	[value]"Trash"
+
+
 
 
 
@@ -600,9 +719,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"drop source"		[value]"Global drop"
 
 	[tag]"worth"	[value]"Trash"
-
-
-
+	
+	
 
 
 

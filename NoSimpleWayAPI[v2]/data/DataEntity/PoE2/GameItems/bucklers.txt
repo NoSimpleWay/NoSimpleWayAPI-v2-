@@ -163,6 +163,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"defence type"		[value]"Evasion"
 	
 	[tag]"item tag"		[value]"Introduced: Dawn of the Hunt league"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -339,6 +343,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"defence type"		[value]"Evasion"
 	
 	[tag]"item tag"		[value]"Introduced: Dawn of the Hunt league"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 	
@@ -367,6 +375,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"defence type"		[value]"Evasion"
 	
 	[tag]"item tag"		[value]"Introduced: Dawn of the Hunt league"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 	
@@ -850,7 +862,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Expert Edged Buckler"
-	[tag]"name RU"	[value]"Ѕаклер с остриЄм эксперта"
+	[tag]"name RU"	[value]"Баклер с остриём эксперта"
 
 	[tag]"icon path"	[value]"EdgedBuckler"
 	[tag]"base class"	[value]"Shields"
@@ -892,7 +904,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Array Buckler"
-	[tag]"name RU"	[value]" олющий баклер"
+	[tag]"name RU"	[value]"Колющий баклер"
 
 	[tag]"icon path"	[value]"ArrayBuckler"
 	[tag]"base class"	[value]"Bucklers"
@@ -914,5 +926,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"DAE tier"		[value]"Default"
 	
 	[tag]"item tag"		[value]"Introduced: Dawn of the Hunt league"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"

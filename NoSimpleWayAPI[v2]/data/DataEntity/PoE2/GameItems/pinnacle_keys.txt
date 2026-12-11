@@ -59,6 +59,31 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Weathered Crisis Fragment"
+	[tag]"name RU"		[value]"Выветрившийся переломный фрагмент"
+
+	[tag]"icon path"	[value]"WeatheredCrisis"
+	[tag]"base class"	[value]"Pinnacle Keys"
+	
+	[tag]"item tag"		[value]"Piece of set"
+	
+	[tag]"item tag"		[value]"Loot source: Boss"
+	[tag]"item tag"		[value]"Boss pass"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -141,6 +166,70 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Piece of set"
 	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+	
+	[tag]"item tag"		[value]"Loot source: Boss"
+	[tag]"item tag"		[value]"Boss pass"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+###############################################################
+#________________CoW league section
+###############################################################
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Sevira's First Signet"
+	[tag]"name RU"		[value]"Первая печать Севираса"
+
+	[tag]"icon path"	[value]"SevirasFirstSignet"
+	[tag]"base class"	[value]"Pinnacle Keys"
+	
+	[tag]"item tag"		[value]"Piece of set"
+
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"item tag"		[value]"Loot source: Boss"
+	[tag]"item tag"		[value]"Boss pass"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Sevira's Second Signet"
+	[tag]"name RU"		[value]"Первая печать Севираса"
+
+	[tag]"icon path"	[value]"SevirasSecondSignet"
+	[tag]"base class"	[value]"Pinnacle Keys"
+	
+	[tag]"item tag"		[value]"Piece of set"
+
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"item tag"		[value]"Loot source: Boss"
+	[tag]"item tag"		[value]"Boss pass"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Sevira's Third Signet"
+	[tag]"name RU"		[value]"Первая печать Севираса"
+
+	[tag]"icon path"	[value]"SevirasThirdSignet"
+	[tag]"base class"	[value]"Pinnacle Keys"
+	
+	[tag]"item tag"		[value]"Piece of set"
+
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
 	
 	[tag]"item tag"		[value]"Loot source: Boss"
 	[tag]"item tag"		[value]"Boss pass"

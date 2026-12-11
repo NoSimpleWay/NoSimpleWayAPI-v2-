@@ -255,6 +255,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"		[value]"Deleted"
 	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
 	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	[tag]"worth"		[value]"Trash"
 
 
@@ -284,6 +287,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"		[value]"Deleted"
 	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
 	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	[tag]"worth"		[value]"Trash"
 
 
@@ -309,6 +315,9 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Deleted"
 	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 	
 	[tag]"worth"		[value]"Trash"
 
@@ -479,6 +488,98 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"worth"		[value]"Trash"
 
+
+
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Chieftain Bow"
+	[tag]"name RU"		[value]"Лук вождя"
+
+	[tag]"icon path"	[value]"CultistBow"
+	[tag]"base class"	[value]"Bows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Trash"
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Warbow"
+	[tag]"name RU"		[value]"Лук войны"
+
+	[tag]"icon path"	[value]"CultistBow"
+	[tag]"base class"	[value]"Bows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Trash"
+
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Double Limb Bow"
+	[tag]"name RU"		[value]"Лук с двойными плечами"
+
+	[tag]"icon path"	[value]"DoubleLimbBow"
+	[tag]"base class"	[value]"Bows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+
+	
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	
+	[tag]"worth"		[value]"Trash"
+	
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Greatbow"
+	[tag]"name RU"		[value]"Ѕольшой лук"
+
+	[tag]"icon path"	[value]"CrudeBow"
+	[tag]"base class"	[value]"Bows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+
+	
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Trash"
+	
 
 
 
@@ -799,6 +900,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"		[value]"Deleted"
 	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
 	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	
 	
@@ -1006,58 +1110,6 @@ ADD_NEW_DATA_ENTITY
 
 	
 	
-	
-	#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"		[value]"Greatbow"
-	[tag]"name RU"		[value]"Ѕольшой лук"
-
-	[tag]"icon path"	[value]"CrudeBow"
-	[tag]"base class"	[value]"Bows"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"4"
-	
-
-	
-	
-	[tag]"usability"		[value]"Unpopular"
-	[tag]"drop source"		[value]"Global drop"
-	
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-	
-	[tag]"worth"		[value]"Trash"
-	
-	#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"		[value]"Double Limb Bow"
-	[tag]"name RU"		[value]"Лук с двойными плечами"
-
-	[tag]"icon path"	[value]"DoubleLimbBow"
-	[tag]"base class"	[value]"Bows"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"4"
-	
-
-	
-	
-	[tag]"usability"		[value]"Unpopular"
-	[tag]"drop source"		[value]"Global drop"
-	
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-	
-	[tag]"worth"		[value]"Trash"
 	
 
 

@@ -1,482 +1,696 @@
 START
 start[0ms] Delay status:	Minimal
-	(Graphic core) Create new texture atlas[W:8192][H:8192][DEPTH:6408][BYTE_MODE:5121][229ms] Delay status:	Medium
+	(Graphic core) Create new texture atlas[W:8192][H:8192][DEPTH:6408][BYTE_MODE:5121][268ms] Delay status:	High
 	(Graphic core) Create RenderBatcher[12ms] Delay status:	Very low
 	(Graphic core) Success: create new shader
-	(Graphic core) Register vertex attributes (for default shader)[3ms] Delay status:	Minimal
+	(Graphic core) Register vertex attributes (for default shader)[10ms] Delay status:	Very low
 	(Graphic core) Success: create new shader
 	(Graphic core) Compile shader (for default[3ms] Delay status:	Minimal
 	(Graphic core) Register vertex attributes (for PBR shader[1ms] Delay status:	Minimal
 	(Graphic core) Success: create new shader
-	(Graphic core) Compile shader (for PBR[1ms] Delay status:	Minimal
-	(Graphic core) Register vertex attributes (for test shader[0ms] Delay status:	Minimal
+	(Graphic core) Compile shader (for PBR[10ms] Delay status:	Very low
+	(Graphic core) Register vertex attributes (for test shader[1ms] Delay status:	Minimal
 	(Graphic core) Success: create new shader
-	(Graphic core) Compile shader (for test[1ms] Delay status:	Minimal
-	(Graphic core) Register vertex attributes (for blur shader[1ms] Delay status:	Minimal
+	(Graphic core) Compile shader (for test[7ms] Delay status:	Minimal
+	(Graphic core) Register vertex attributes (for blur shader[0ms] Delay status:	Minimal
 	(Graphic core) Success: create new shader
-	(Graphic core) Compile shader (for blur[1ms] Delay status:	Minimal
-	(Graphic core) Create new texture atlas[W:2048][H:1024][DEPTH:6408][BYTE_MODE:5121][52ms] Delay status:	Low
+	(Graphic core) Compile shader (for blur[11ms] Delay status:	Very low
+	(Graphic core) Create new texture atlas[W:2048][H:1024][DEPTH:6408][BYTE_MODE:5121][53ms] Delay status:	Low
 	(Graphic core) Create texture atlas[0][2ms] Delay status:	Minimal
-	(Graphic core) Draw skydome to texture atlas[233ms] Delay status:	Medium
-	(Graphic core) Load style [lead and gold][2ms] Delay status:	Minimal
-	(Graphic core) Load style [dark spruce][1ms] Delay status:	Minimal
-	(Graphic core) Load style [Strict gray][1ms] Delay status:	Minimal
+	(Graphic core) Draw skydome to texture atlas[219ms] Delay status:	Medium
+	(Graphic core) Load style [lead and gold][5ms] Delay status:	Minimal
+	(Graphic core) Load style [dark spruce][5ms] Delay status:	Minimal
+	(Graphic core) Load style [Strict gray][2ms] Delay status:	Minimal
 	(Graphic core) Load style [Path of black][1ms] Delay status:	Minimal
-	(Graphic core) Load style [Basalt][3ms] Delay status:	Minimal
+	(Graphic core) Load style [Basalt][7ms] Delay status:	Minimal
 	(Graphic core) Success: try load font: palatino
-	(Graphic core) Load font [palantino][2ms] Delay status:	Minimal
+	(Graphic core) Load font [palantino][7ms] Delay status:	Minimal
 	(Graphic core) Success: try load font: fontin
-	(Graphic core) Load font [fontin][3ms] Delay status:	Minimal
+	(Graphic core) Load font [fontin][8ms] Delay status:	Minimal
 	(Graphic core) init graphic core[0ms] Delay status:	Minimal
 	(Graphic core) init input core[0ms] Delay status:	Minimal
-	(Graphic core) init sound engine[37ms] Delay status:	Very low
+	(Graphic core) init sound engine[34ms] Delay status:	Very low
 	(Graphic core) max_texture_size:[32768]
 		(EWindowMain) size of EButtonGroup [680]
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/stackable_currency.txt[18ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/omens.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/tattoos.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/threads.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/gold.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/grafts.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/delve_stackable_socketable_currency.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/oils.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/catalysts.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/charms.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/chart.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/currency_shards.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/delirium_orbs.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/fossils.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/map_splinters.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/breach_blessings.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/harbinger_scrolls.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/tainted_currency.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/tinctures.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/transfigured_gems.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/expedition_currency.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/scouting_reports.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/eldritch_currency.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/enshrouded_items.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/incubators.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/incursion_items.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/vials.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/viscera.txt[5ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/nets.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/essences.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/currency.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/amulets.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/abyss_jewels.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/belts.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/rings.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/jewels.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/divinations.txt[10ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/body_armours.txt[7ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/gloves.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/helmets.txt[6ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/boots.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/contracts.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/corpses.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/blueprints.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_brooch.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_cloak.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_gear.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_targets.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_tool.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/trinkets.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/bows.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/quivers.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/two_hand_axes.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/two_hand_maces.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/two_hand_swords.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/warstaves.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/wombgifts.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/rune_daggers.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/sceptres.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/wands.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/staves.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/sanctum_research.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/shields.txt[5ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/claws.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/daggers.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/one_hand_axes.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/one_hand_maces.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/one_hand_swords.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/support_skill_gems.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/skill_gems.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/flasks.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/mana_flasks.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/hybrid_flasks.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/utility_flasks.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/map_fragments.txt[14ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/maps.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/memories.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/misc_map_items.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/harvest_seeds.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/metamorph_samples.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/quest_items.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/relics.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/atlas_region_upgrade_item.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/item_piece.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/ambers_of_the_allflame.txt[5ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/uniques.txt[61ms] Delay status:	Low
-		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/_special_items.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/influence.txt[1ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/stackable_currency.txt[29ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/omens.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/tattoos.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/threads.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/gold.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/grafts.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/delve_stackable_socketable_currency.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/oils.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/catalysts.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/charms.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/chart.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/currency_shards.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/delirium_orbs.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/fossils.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/map_splinters.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/breach_blessings.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/harbinger_scrolls.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/tainted_currency.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/tinctures.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/transfigured_gems.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/expedition_currency.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/scouting_reports.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/eldritch_currency.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/enshrouded_items.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/incubators.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/incursion_items.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/vials.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/viscera.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/nets.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/essences.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/currency.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/amulets.txt[8ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/abyss_jewels.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/belts.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/rings.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/jewels.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/divinations.txt[14ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/body_armours.txt[12ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/gloves.txt[10ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/helmets.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/boots.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/contracts.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/corpses.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/blueprints.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_brooch.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_cloak.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_gear.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_targets.txt[8ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/heist_tool.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/trinkets.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/bows.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/quivers.txt[13ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/two_hand_axes.txt[43ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/two_hand_maces.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/two_hand_swords.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/warstaves.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/wombgifts.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/rune_daggers.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/sceptres.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/wands.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/staves.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/sanctum_research.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/shields.txt[10ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/claws.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/daggers.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/one_hand_axes.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/one_hand_maces.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/one_hand_swords.txt[10ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/support_skill_gems.txt[10ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/skill_gems.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/flasks.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/mana_flasks.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/hybrid_flasks.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/utility_flasks.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/map_fragments.txt[21ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/maps.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/memories.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/misc_map_items.txt[8ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/harvest_seeds.txt[8ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/metamorph_samples.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/quest_items.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/relics.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/atlas_region_upgrade_item.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/item_piece.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/ambers_of_the_allflame.txt[8ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/uniques.txt[55ms] Delay status:	Low
+		(EWindowMain) load data entity: data/DataEntity/PoE1/GameItems/_special_items.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/influence.txt[5ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/base_class.txt[8ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE1/Explicits/basic.txt[149ms] Delay status:	Medium
-		(EWindowMain) load data entity: data/DataEntity/PoE1/Explicits/special.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE1/Explicits/basic.txt[140ms] Delay status:	Medium
+		(EWindowMain) load data entity: data/DataEntity/PoE1/Explicits/special.txt[10ms] Delay status:	Very low
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/_special_items.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/amulets.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/belts.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/body_armours.txt[22ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/amulets.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/belts.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/body_armours.txt[21ms] Delay status:	Very low
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/boots.txt[14ms] Delay status:	Very low
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/bows.txt[3ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/bucklers.txt[5ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/catalysts.txt[3ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/catalysts.txt[2ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/charms.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/crossbows.txt[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/coin.txt[1ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/crossbows.txt[4ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/currency_shards.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/distilled_emotions.txt[4ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/daggers.txt[7ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/distilled_emotions.txt[3ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/essences.txt[6ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/expedition_currency.txt[1ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/expedition_currency.txt[0ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/flasks.txt[1ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/foci.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/gloves.txt[18ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/helmets.txt[23ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/incubators.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/inscribed_utimatum.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/jewels.txt[0ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/gloves.txt[16ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/helmets.txt[25ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/incubators.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/inscribed_utimatum.txt[0ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/jewels.txt[1ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/mana_flasks.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/map_fragments.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/map_splinters.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/omens.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/one_hand_maces.txt[9ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/pinnacle_keys.txt[1ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/map_fragments.txt[2ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/map_splinters.txt[0ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/omens.txt[10ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/one_hand_maces.txt[10ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/one_hand_swords.txt[2ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/pinnacle_keys.txt[6ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/quarterstaves.txt[5ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/quivers.txt[1ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/relics.txt[1ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/rings.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/sceptres.txt[2ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/shields.txt[22ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/skill_gems.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/socketable.txt[36ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/spears.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/stackable_currency.txt[9ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/staves.txt[3ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/support_gems.txt[36ms] Delay status:	Very low
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/tablets.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/talismans.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/trial_coins.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/two_hand_maces.txt[10ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/sceptres.txt[1ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/shields.txt[19ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/skill_gems.txt[8ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/socketable.txt[26ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/spears.txt[3ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/stackable_currency.txt[14ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/staves.txt[2ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/support_gems.txt[35ms] Delay status:	Very low
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/tablets.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/talismans.txt[3ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/traps.txt[6ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/trial_coins.txt[1ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/two_hand_maces.txt[9ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/two_hand_swords.txt[3ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/uncut.txt[4ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/vault_keys.txt[0ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/vault_keys.txt[1ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/wands.txt[2ms] Delay status:	Minimal
 		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/waystones.txt[0ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/wombgifts.txt[1ms] Delay status:	Minimal
-		(EWindowMain) load data entity: data/DataEntity/localisation.txt[40ms] Delay status:	Very low
-		(EWindowMain) split data entity to named structs[5ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/PoE2/GameItems/wombgifts.txt[0ms] Delay status:	Minimal
+		(EWindowMain) load data entity: data/DataEntity/localisation.txt[39ms] Delay status:	Very low
+		(EWindowMain) split data entity to named structs[4ms] Delay status:	Minimal
 		(EWindowMain) add game item data entity to named lists[1ms] Delay status:	Minimal
-		(EWindowMain) register default filter rules[1ms] Delay status:	Minimal
-		(EWindowMain) import filter rules for PoE1[22ms] Delay status:	Very low
-		(EWindowMain) import filter rules for PoE2[27ms] Delay status:	Very low
-		(EWindowMain) preload textures[10ms] Delay status:	Very low
+		(EWindowMain) register default filter rules[0ms] Delay status:	Minimal
+		(EWindowMain) import filter rules for PoE1[37ms] Delay status:	Very low
+		(EWindowMain) import filter rules for PoE2[31ms] Delay status:	Very low
+		(EWindowMain) preload textures[14ms] Delay status:	Very low
 		(EWindowMain) register rarity[0ms] Delay status:	Minimal
 		(EWindowMain) register alternate quality[0ms] Delay status:	Minimal
-		(EWindowMain) ERROR: Texture [data/textures/icons/box_switcher_on.png] do not exist![16ms] Delay status:	Very low
+		(EWindowMain) ERROR: Texture [data/textures/icons/box_switcher_on.png] do not exist![18ms] Delay status:	Very low
 		(EWindowMain) register game item attributes[0ms] Delay status:	Minimal
-		(EWindowMain) import loot pattern[51ms] Delay status:	Low
+		(EWindowMain) import loot pattern[57ms] Delay status:	Low
 		(EWindowMain) ID string[0][103]
-		(EWindowMain) ID string[1][72]
-		(EWindowMain) ID string[2][83]
-		(EWindowMain) ID string[3][79]
+		(EWindowMain) ID string[1][74]
+		(EWindowMain) ID string[2][88]
+		(EWindowMain) ID string[3][81]
 		(EWindowMain) ID string[4][90]
-		(EWindowMain) ID string[5][83]
+		(EWindowMain) ID string[5][85]
 		(EWindowMain) ID string[6][90]
 		(EWindowMain) ID string[7][79]
-		(EWindowMain) ID string[8][87]
+		(EWindowMain) ID string[8][88]
 		(EWindowMain) ID string[9][99]
 		(EWindowMain) ID string[10][106]
-		(EWindowMain) ID string[11][82]
-		(EWindowMain) ID string[12][78]
-		(EWindowMain) ID string[13][81]
-		(EWindowMain) ID string[14][111]
-		(EWindowMain) ID string[15][97]
-		(EWindowMain) ID string[16][83]
+		(EWindowMain) ID string[11][84]
+		(EWindowMain) ID string[12][79]
+		(EWindowMain) ID string[13][86]
+		(EWindowMain) ID string[14][114]
+		(EWindowMain) ID string[15][99]
+		(EWindowMain) ID string[16][85]
 		(EWindowMain) ID string[17][104]
 		(EWindowMain) ID string[18][89]
-		(EWindowMain) ID string[19][93]
+		(EWindowMain) ID string[19][95]
 		(EWindowMain) ID string[20][74]
 		(EWindowMain) ID string[21][98]
-		(EWindowMain) ID string[22][92]
-		(EWindowMain) ID string[23][100]
-		(EWindowMain) ID string[24][86]
-		(EWindowMain) ID string[25][86]
-		(EWindowMain) ID string[26][102]
-		(EWindowMain) ID string[27][94]
-		(EWindowMain) ID string[28][94]
-		(EWindowMain) ID string[29][87]
-		(EWindowMain) ID string[30][99]
+		(EWindowMain) ID string[22][95]
+		(EWindowMain) ID string[23][101]
+		(EWindowMain) ID string[24][88]
+		(EWindowMain) ID string[25][85]
+		(EWindowMain) ID string[26][101]
+		(EWindowMain) ID string[27][96]
+		(EWindowMain) ID string[28][96]
+		(EWindowMain) ID string[29][89]
+		(EWindowMain) ID string[30][102]
 		(EWindowMain) ID string[31][93]
-		(EWindowMain) ID string[32][88]
-		(EWindowMain) ID string[33][98]
+		(EWindowMain) ID string[32][91]
+		(EWindowMain) ID string[33][100]
 		(EWindowMain) ID string[34][91]
-		(EWindowMain) ID string[35][95]
-		(EWindowMain) ID string[36][83]
-		(EWindowMain) ID string[37][81]
-		(EWindowMain) ID string[38][91]
-		(EWindowMain) ID string[39][94]
+		(EWindowMain) ID string[35][97]
+		(EWindowMain) ID string[36][84]
+		(EWindowMain) ID string[37][84]
+		(EWindowMain) ID string[38][97]
+		(EWindowMain) ID string[39][95]
 		(EWindowMain) ID string[40][92]
-		(EWindowMain) ID string[41][98]
-		(EWindowMain) ID string[42][76]
-		(EWindowMain) ID string[43][80]
-		(EWindowMain) ID string[44][67]
-		(EWindowMain) ID string[45][79]
-		(EWindowMain) ID string[46][86]
-		(EWindowMain) ID string[47][85]
-		(EWindowMain) ID string[48][92]
-		(EWindowMain) ID string[49][72]
-		(EWindowMain) ID string[50][85]
-		(EWindowMain) ID string[51][82]
-		(EWindowMain) ID string[52][78]
-		(EWindowMain) ID string[53][108]
-		(EWindowMain) ID string[54][69]
-		(EWindowMain) ID string[55][94]
-		(EWindowMain) ID string[56][101]
+		(EWindowMain) ID string[41][99]
+		(EWindowMain) ID string[42][80]
+		(EWindowMain) ID string[43][82]
+		(EWindowMain) ID string[44][70]
+		(EWindowMain) ID string[45][84]
+		(EWindowMain) ID string[46][89]
+		(EWindowMain) ID string[47][86]
+		(EWindowMain) ID string[48][93]
+		(EWindowMain) ID string[49][73]
+		(EWindowMain) ID string[50][87]
+		(EWindowMain) ID string[51][84]
+		(EWindowMain) ID string[52][79]
+		(EWindowMain) ID string[53][110]
+		(EWindowMain) ID string[54][71]
+		(EWindowMain) ID string[55][96]
+		(EWindowMain) ID string[56][102]
 		(EWindowMain) ID string[57][94]
-		(EWindowMain) ID string[58][95]
-		(EWindowMain) ID string[59][86]
-		(EWindowMain) ID string[60][78]
+		(EWindowMain) ID string[58][97]
+		(EWindowMain) ID string[59][88]
+		(EWindowMain) ID string[60][83]
 		(EWindowMain) ID string[61][99]
-		(EWindowMain) ID string[62][96]
-		(EWindowMain) ID string[63][82]
+		(EWindowMain) ID string[62][98]
+		(EWindowMain) ID string[63][83]
 		(EWindowMain) ID string[64][85]
 		(EWindowMain) ID string[65][87]
-		(EWindowMain) ID string[66][84]
-		(EWindowMain) ID string[67][93]
-		(EWindowMain) ID string[68][85]
-		(EWindowMain) ID string[69][99]
-		(EWindowMain) ID string[70][77]
-		(EWindowMain) ID string[71][88]
-		(EWindowMain) ID string[72][83]
-		(EWindowMain) ID string[73][90]
-		(EWindowMain) ID string[74][108]
-		(EWindowMain) ID string[75][85]
+		(EWindowMain) ID string[66][86]
+		(EWindowMain) ID string[67][96]
+		(EWindowMain) ID string[68][87]
+		(EWindowMain) ID string[69][101]
+		(EWindowMain) ID string[70][80]
+		(EWindowMain) ID string[71][89]
+		(EWindowMain) ID string[72][87]
+		(EWindowMain) ID string[73][91]
+		(EWindowMain) ID string[74][109]
+		(EWindowMain) ID string[75][88]
 		(EWindowMain) ID string[76][81]
-		(EWindowMain) ID string[77][80]
+		(EWindowMain) ID string[77][83]
 		(EWindowMain) ID string[78][95]
 		(EWindowMain) ID string[79][98]
-		(EWindowMain) ID string[80][88]
-		(EWindowMain) ID string[81][92]
+		(EWindowMain) ID string[80][92]
+		(EWindowMain) ID string[81][96]
 		(EWindowMain) ID string[82][101]
-		(EWindowMain) ID string[83][84]
-		(EWindowMain) ID string[84][98]
-		(EWindowMain) ID string[85][96]
-		(EWindowMain) ID string[86][100]
-		(EWindowMain) ID string[87][83]
-		(EWindowMain) ID string[88][72]
-		(EWindowMain) ID string[89][110]
-		(EWindowMain) ID string[90][98]
+		(EWindowMain) ID string[83][86]
+		(EWindowMain) ID string[84][100]
+		(EWindowMain) ID string[85][98]
+		(EWindowMain) ID string[86][101]
+		(EWindowMain) ID string[87][84]
+		(EWindowMain) ID string[88][74]
+		(EWindowMain) ID string[89][113]
+		(EWindowMain) ID string[90][101]
 		(EWindowMain) ID string[91][79]
-		(EWindowMain) ID string[92][116]
-		(EWindowMain) ID string[93][92]
-		(EWindowMain) ID string[94][102]
-		(EWindowMain) ID string[95][97]
-		(EWindowMain) ID string[96][94]
-		(EWindowMain) ID string[97][92]
-		(EWindowMain) ID string[98][94]
-		(EWindowMain) ID string[99][110]
-		(EWindowMain) ID string[100][101]
-		(EWindowMain) ID string[101][104]
-		(EWindowMain) ID string[102][84]
-		(EWindowMain) ID string[103][95]
-		(EWindowMain) ID string[104][89]
-		(EWindowMain) ID string[105][88]
-		(EWindowMain) ID string[106][79]
+		(EWindowMain) ID string[92][119]
+		(EWindowMain) ID string[93][93]
+		(EWindowMain) ID string[94][103]
+		(EWindowMain) ID string[95][98]
+		(EWindowMain) ID string[96][99]
+		(EWindowMain) ID string[97][94]
+		(EWindowMain) ID string[98][93]
+		(EWindowMain) ID string[99][114]
+		(EWindowMain) ID string[100][102]
+		(EWindowMain) ID string[101][105]
+		(EWindowMain) ID string[102][88]
+		(EWindowMain) ID string[103][99]
+		(EWindowMain) ID string[104][91]
+		(EWindowMain) ID string[105][90]
+		(EWindowMain) ID string[106][83]
 		(EWindowMain) ID string[107][115]
-		(EWindowMain) ID string[108][91]
-		(EWindowMain) ID string[109][86]
-		(EWindowMain) ID string[110][86]
+		(EWindowMain) ID string[108][92]
+		(EWindowMain) ID string[109][88]
+		(EWindowMain) ID string[110][87]
 		(EWindowMain) ID string[111][69]
-		(EWindowMain) ID string[112][92]
-		(EWindowMain) ID string[113][80]
-		(EWindowMain) ID string[114][116]
-		(EWindowMain) ID string[115][85]
-		(EWindowMain) ID string[116][86]
-		(EWindowMain) ID string[117][89]
-		(EWindowMain) ID string[118][85]
-		(EWindowMain) ID string[119][89]
-		(EWindowMain) ID string[120][102]
-		(EWindowMain) ID string[121][89]
-		(EWindowMain) ID string[122][92]
-		(EWindowMain) ID string[123][70]
+		(EWindowMain) ID string[112][96]
+		(EWindowMain) ID string[113][86]
+		(EWindowMain) ID string[114][120]
+		(EWindowMain) ID string[115][86]
+		(EWindowMain) ID string[116][89]
+		(EWindowMain) ID string[117][92]
+		(EWindowMain) ID string[118][86]
+		(EWindowMain) ID string[119][91]
+		(EWindowMain) ID string[120][104]
+		(EWindowMain) ID string[121][91]
+		(EWindowMain) ID string[122][93]
+		(EWindowMain) ID string[123][72]
 		(EWindowMain) ID string[124][75]
-		(EWindowMain) ID string[125][83]
-		(EWindowMain) ID string[126][86]
-		(EWindowMain) ID string[127][80]
-		(EWindowMain) ID string[128][83]
-		(EWindowMain) ID string[129][85]
+		(EWindowMain) ID string[125][87]
+		(EWindowMain) ID string[126][88]
+		(EWindowMain) ID string[127][81]
+		(EWindowMain) ID string[128][87]
+		(EWindowMain) ID string[129][86]
 		(EWindowMain) ID string[130][91]
-		(EWindowMain) ID string[131][89]
-		(EWindowMain) ID string[132][72]
-		(EWindowMain) ID string[133][94]
+		(EWindowMain) ID string[131][91]
+		(EWindowMain) ID string[132][73]
+		(EWindowMain) ID string[133][97]
 		(EWindowMain) ID string[134][99]
-		(EWindowMain) ID string[135][84]
-		(EWindowMain) ID string[136][81]
-		(EWindowMain) ID string[137][95]
-		(EWindowMain) ID string[138][65]
-		(EWindowMain) ID string[139][100]
-		(EWindowMain) ID string[140][82]
-		(EWindowMain) ID string[141][93]
-		(EWindowMain) ID string[142][93]
-		(EWindowMain) ID string[143][100]
-		(EWindowMain) ID string[144][105]
-		(EWindowMain) ID string[145][85]
+		(EWindowMain) ID string[135][87]
+		(EWindowMain) ID string[136][82]
+		(EWindowMain) ID string[137][98]
+		(EWindowMain) ID string[138][66]
+		(EWindowMain) ID string[139][101]
+		(EWindowMain) ID string[140][83]
+		(EWindowMain) ID string[141][94]
+		(EWindowMain) ID string[142][98]
+		(EWindowMain) ID string[143][102]
+		(EWindowMain) ID string[144][107]
+		(EWindowMain) ID string[145][87]
 		(EWindowMain) ID string[146][72]
-		(EWindowMain) ID string[147][67]
-		(EWindowMain) ID string[148][73]
-		(EWindowMain) ID string[149][78]
-		(EWindowMain) ID string[150][80]
-		(EWindowMain) ID string[151][97]
-		(EWindowMain) ID string[152][89]
+		(EWindowMain) ID string[147][69]
+		(EWindowMain) ID string[148][76]
+		(EWindowMain) ID string[149][81]
+		(EWindowMain) ID string[150][86]
+		(EWindowMain) ID string[151][100]
+		(EWindowMain) ID string[152][90]
 		(EWindowMain) ID string[153][96]
-		(EWindowMain) ID string[154][96]
-		(EWindowMain) ID string[155][95]
+		(EWindowMain) ID string[154][98]
+		(EWindowMain) ID string[155][98]
 		(EWindowMain) ID string[156][78]
 		(EWindowMain) ID string[157][96]
-		(EWindowMain) ID string[158][102]
-		(EWindowMain) ID string[159][107]
-		(EWindowMain) ID string[160][99]
-		(EWindowMain) ID string[161][92]
-		(EWindowMain) ID string[162][99]
-		(EWindowMain) ID string[163][87]
-		(EWindowMain) ID string[164][78]
-		(EWindowMain) ID string[165][98]
-		(EWindowMain) ID string[166][87]
-		(EWindowMain) ID string[167][100]
+		(EWindowMain) ID string[158][106]
+		(EWindowMain) ID string[159][108]
+		(EWindowMain) ID string[160][100]
+		(EWindowMain) ID string[161][93]
+		(EWindowMain) ID string[162][101]
+		(EWindowMain) ID string[163][88]
+		(EWindowMain) ID string[164][80]
+		(EWindowMain) ID string[165][101]
+		(EWindowMain) ID string[166][88]
+		(EWindowMain) ID string[167][104]
 		(EWindowMain) ID string[168][98]
-		(EWindowMain) ID string[169][92]
-		(EWindowMain) ID string[170][88]
-		(EWindowMain) ID string[171][113]
-		(EWindowMain) ID string[172][103]
-		(EWindowMain) ID string[173][117]
-		(EWindowMain) ID string[174][107]
+		(EWindowMain) ID string[169][95]
+		(EWindowMain) ID string[170][90]
+		(EWindowMain) ID string[171][114]
+		(EWindowMain) ID string[172][105]
+		(EWindowMain) ID string[173][118]
+		(EWindowMain) ID string[174][112]
 		(EWindowMain) ID string[175][91]
-		(EWindowMain) ID string[176][120]
-		(EWindowMain) ID string[177][103]
-		(EWindowMain) ID string[178][122]
-		(EWindowMain) ID string[179][103]
+		(EWindowMain) ID string[176][122]
+		(EWindowMain) ID string[177][107]
+		(EWindowMain) ID string[178][125]
+		(EWindowMain) ID string[179][105]
 		(EWindowMain) ID string[180][116]
-		(EWindowMain) ID string[181][108]
-		(EWindowMain) ID string[182][102]
+		(EWindowMain) ID string[181][112]
+		(EWindowMain) ID string[182][103]
 		(EWindowMain) ID string[183][100]
-		(EWindowMain) ID string[184][117]
-		(EWindowMain) ID string[185][100]
-		(EWindowMain) ID string[186][103]
+		(EWindowMain) ID string[184][119]
+		(EWindowMain) ID string[185][102]
+		(EWindowMain) ID string[186][110]
 		(EWindowMain) ID string[187][83]
-		(EWindowMain) ID string[188][99]
-		(EWindowMain) ID string[189][88]
-		(EWindowMain) ID string[190][94]
-		(EWindowMain) ID string[191][87]
-		(EWindowMain) ID string[192][92]
-		(EWindowMain) ID string[193][104]
+		(EWindowMain) ID string[188][101]
+		(EWindowMain) ID string[189][89]
+		(EWindowMain) ID string[190][95]
+		(EWindowMain) ID string[191][91]
+		(EWindowMain) ID string[192][94]
+		(EWindowMain) ID string[193][108]
 		(EWindowMain) ID string[194][82]
-		(EWindowMain) ID string[195][80]
-		(EWindowMain) ID string[196][92]
-		(EWindowMain) ID string[197][86]
-		(EWindowMain) ID string[198][75]
-		(EWindowMain) ID string[199][90]
-		(EWindowMain) ID string[200][97]
-		(EWindowMain) ID string[201][97]
-		(EWindowMain) ID string[202][84]
-		(EWindowMain) ID string[203][85]
-		(EWindowMain) ID string[204][99]
-		(EWindowMain) ID string[205][87]
+		(EWindowMain) ID string[195][84]
+		(EWindowMain) ID string[196][93]
+		(EWindowMain) ID string[197][87]
+		(EWindowMain) ID string[198][76]
+		(EWindowMain) ID string[199][92]
+		(EWindowMain) ID string[200][100]
+		(EWindowMain) ID string[201][101]
+		(EWindowMain) ID string[202][85]
+		(EWindowMain) ID string[203][87]
+		(EWindowMain) ID string[204][98]
+		(EWindowMain) ID string[205][90]
 		(EWindowMain) ID string[206][96]
-		(EWindowMain) ID string[207][98]
-		(EWindowMain) ID string[208][91]
-		(EWindowMain) ID string[209][74]
-		(EWindowMain) ID string[210][90]
-		(EWindowMain) ID string[211][79]
-		(EWindowMain) ID string[212][84]
+		(EWindowMain) ID string[207][99]
+		(EWindowMain) ID string[208][92]
+		(EWindowMain) ID string[209][77]
+		(EWindowMain) ID string[210][92]
+		(EWindowMain) ID string[211][80]
+		(EWindowMain) ID string[212][88]
 		(EWindowMain) ID string[213][91]
-		(EWindowMain) ID string[214][70]
-		(EWindowMain) ID string[215][100]
-		(EWindowMain) ID string[216][91]
-		(EWindowMain) ID string[217][93]
+		(EWindowMain) ID string[214][73]
+		(EWindowMain) ID string[215][102]
+		(EWindowMain) ID string[216][92]
+		(EWindowMain) ID string[217][96]
 		(EWindowMain) ID string[218][88]
 		(EWindowMain) ID string[219][98]
-		(EWindowMain) ID string[220][91]
+		(EWindowMain) ID string[220][94]
 		(EWindowMain) ID string[221][90]
-		(EWindowMain) ID string[222][92]
-		(EWindowMain) ID string[223][72]
-		(EWindowMain) ID string[224][81]
+		(EWindowMain) ID string[222][93]
+		(EWindowMain) ID string[223][74]
+		(EWindowMain) ID string[224][80]
 		(EWindowMain) ID string[225][92]
-		(EWindowMain) ID string[226][104]
-		(EWindowMain) ID string[227][81]
-		(EWindowMain) ID string[228][87]
-		(EWindowMain) ID string[229][94]
+		(EWindowMain) ID string[226][105]
+		(EWindowMain) ID string[227][82]
+		(EWindowMain) ID string[228][90]
+		(EWindowMain) ID string[229][95]
 		(EWindowMain) ID string[230][85]
-		(EWindowMain) ID string[231][98]
-		(EWindowMain) ID string[232][108]
-		(EWindowMain) ID string[233][91]
-		(EWindowMain) ID string[234][74]
-		(EWindowMain) ID string[235][81]
-		(EWindowMain) ID string[236][95]
-		(EWindowMain) ID string[237][90]
-		(EWindowMain) ID string[238][109]
-		(EWindowMain) ID string[239][99]
-		(EWindowMain) ID string[240][107]
-		(EWindowMain) ID string[241][85]
-		(EWindowMain) ID string[242][89]
-		(EWindowMain) ID string[243][98]
-		(EWindowMain) ID string[244][104]
+		(EWindowMain) ID string[231][102]
+		(EWindowMain) ID string[232][113]
+		(EWindowMain) ID string[233][94]
+		(EWindowMain) ID string[234][75]
+		(EWindowMain) ID string[235][82]
+		(EWindowMain) ID string[236][99]
+		(EWindowMain) ID string[237][91]
+		(EWindowMain) ID string[238][110]
+		(EWindowMain) ID string[239][101]
+		(EWindowMain) ID string[240][109]
+		(EWindowMain) ID string[241][87]
+		(EWindowMain) ID string[242][91]
+		(EWindowMain) ID string[243][100]
+		(EWindowMain) ID string[244][106]
 		(EWindowMain) ID string[245][100]
-		(EWindowMain) ID string[246][80]
-		(EWindowMain) ID string[247][88]
-		(EWindowMain) ID string[248][95]
+		(EWindowMain) ID string[246][81]
+		(EWindowMain) ID string[247][89]
+		(EWindowMain) ID string[248][97]
 		(EWindowMain) ID string[249][75]
 		(EWindowMain) ID string[250][71]
-		(EWindowMain) ID string[251][74]
-		(EWindowMain) ID string[252][108]
+		(EWindowMain) ID string[251][77]
+		(EWindowMain) ID string[252][110]
 		(EWindowMain) ID string[253][80]
-		(EWindowMain) ID string[254][80]
+		(EWindowMain) ID string[254][84]
 		(EWindowMain) ID string[255][93]
-		(EWindowMain) load config from disc[2ms] Delay status:	Minimal
-		(EWindowMain) load config filter versions[0ms] Delay status:	Minimal
+		(EWindowMain) load config from disc[7ms] Delay status:	Minimal
+		(EWindowMain) load config filter versions[5ms] Delay status:	Minimal
 		(EWindowMain) ![1]
 		(EWindowMain) ![2]
 		(EWindowMain) ![3]
 		(EWindowMain) ![4]
 		(EWindowMain) ![5]
-		(EWindowMain) register color editor[1ms] Delay status:	Minimal
+		(EWindowMain) register color editor[6ms] Delay status:	Minimal
 		(EWindowMain) register bottom search line[1ms] Delay status:	Minimal
 		(EWindowMain) register filter tabs[0ms] Delay status:	Minimal
-		(EWindowMain) register styles group[112ms] Delay status:	Medium
+		(EWindowMain) register styles group[104ms] Delay status:	Medium
 		(EWindowMain) register loot filter errors group[0ms] Delay status:	Minimal
 		(EWindowMain) register loot version configurator group[1ms] Delay status:	Minimal
-		(EWindowMain) register create new loot filter group[0ms] Delay status:	Minimal
-		(EWindowMain) register data entities group[3ms] Delay status:	Minimal
+		(EWindowMain) register create new loot filter group[1ms] Delay status:	Minimal
+		(EWindowMain) register data entities group[2ms] Delay status:	Minimal
 		(EWindowMain) register world parameters group[1ms] Delay status:	Minimal
-		(EWindowMain) register loot simulator group[15ms] Delay status:	Very low
+		(EWindowMain) register loot simulator group[18ms] Delay status:	Very low
 		(EWindowMain) register add content to filter blcok group[1ms] Delay status:	Minimal
-		(EWindowMain) register sound group[3ms] Delay status:	Minimal
-		(EWindowMain) Load loot filter list[29ms] Delay status:	Very low
+		(EWindowMain) register sound group[2ms] Delay status:	Minimal
+		(EWindowMain) Load loot filter list[315ms] Delay status:	High
 		(EWindowMain) register loot filter list group[0ms] Delay status:	Minimal
-		(EWindowMain) register about group[2ms] Delay status:	Minimal
+		(EWindowMain) register about group[3ms] Delay status:	Minimal
 		(EWindowMain) register filter block colour editor block[1ms] Delay status:	Minimal
 		(EWindowMain) register explicit manager group[50ms] Delay status:	Low
 		(EWindowMain) register poe ninja price checker group[2ms] Delay status:	Minimal
-		(EWindowMain) regiter head buttons group[6ms] Delay status:	Minimal
+		(EWindowMain) regiter head buttons group[5ms] Delay status:	Minimal
 		(EWindowMain) register confirm deleting filter block group[0ms] Delay status:	Minimal
-		(EWindowMain) register confirm opening autogenerated loot filter group[0ms] Delay status:	Minimal
+		(EWindowMain) register confirm opening autogenerated loot filter group[1ms] Delay status:	Minimal
 		(EWindowMain) register confirm opening autosaved loot filter group[0ms] Delay status:	Minimal
-		(EWindowMain) read version from github[3ms] Delay status:	Minimal
+		(EWindowMain) read version from github[7ms] Delay status:	Minimal
 		(EWindowMain) latest version from Github[1.13.0]
 		(EWindowMain) _text [1.13.0]
-		(EWindowMain) check new version from github[483ms] Delay status:	High
+		(EWindowMain) check new version from github[824ms] Delay status:	Very high
 		(EWindowMain) read user pattern[0ms] Delay status:	Minimal
-TOTAL TIME OF (EWindowMain) is [1534ms]
-	(Graphic core) register debug structs[3ms] Delay status:	Minimal
-	(Graphic core) ERROR: Texture [data/textures/icons/AnAudienceWithTheKing.png] do not exist![1474ms] Delay status:	UNACCEPTABLE!
-	(Graphic core) ERROR: Texture [data/textures/icons/AnAudienceWithTheKing.png] do not exist![1300ms] Delay status:	UNACCEPTABLE!
-	(Graphic core) ERROR: Texture [data/textures/icons/LegacyOfMjolner.png] do not exist![623ms] Delay status:	Very high
+TOTAL TIME OF (EWindowMain) is [2706ms]
+	(Graphic core) register debug structs[4ms] Delay status:	Minimal
+	(Graphic core) ERROR: Texture [data/textures/icons/AnAudienceWithTheKing.png] do not exist![1422ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) ERROR: Texture [data/textures/icons/AnAudienceWithTheKing.png] do not exist![1290ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) ERROR: Texture [data/textures/icons/LegacyOfMjolner.png] do not exist![639ms] Delay status:	Very high
+	(Graphic core) ERROR: Texture [data/textures/icons/Crimson Copper.png] do not exist![216ms] Delay status:	Medium
 	(Graphic core) [info]: autorefresh!
 	(Graphic core) Success: Need remove [21] element of button group list
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [action_rotate_variant]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+		(Poe ninja) read poe.ninja cache (Abyss(PoE2))[14ms] Delay status:	Very low
+		(Poe ninja) read poe.ninja cache (Currency(PoE2))[13ms] Delay status:	Very low
+		(Poe ninja) read poe.ninja cache (Delirium(PoE2))[9ms] Delay status:	Minimal
+		(Poe ninja) read poe.ninja cache (Essences(PoE2))[26ms] Delay status:	Very low
+		(Poe ninja) read poe.ninja cache (Expedition(PoE2))[7ms] Delay status:	Minimal
+		(Poe ninja) read poe.ninja cache (Fragments(PoE2))[12ms] Delay status:	Very low
+		(Poe ninja) read poe.ninja cache (LineageSupportGems(PoE2))[24ms] Delay status:	Very low
+		(Poe ninja) read poe.ninja cache (Ritual(PoE2))[20ms] Delay status:	Very low
+		(Poe ninja) read poe.ninja cache (Runes(PoE2))[30ms] Delay status:	Very low
+		(Poe ninja) ERROR: Cannot read [poe ninja cache], because file <C:\Users\Asus\Documents\My Games\Path of Exile\poe_ninja_cache_new/Idol(PoE2).txt> do not exist[1ms] Delay status:	Minimal
+		(Poe ninja) read poe.ninja cache (Ultimatum(PoE2))[20ms] Delay status:	Very low
+		(Poe ninja) read poe.ninja cache (UncutGems(PoE2))[5ms] Delay status:	Minimal
+TOTAL TIME OF (Poe ninja) is [181ms]
+	(Graphic core) open loot filter[C:\Users\Asus\Documents\My Games\Path of Exile 2\DaD2.filter]
+	(Graphic core) _text [C:\Users\Asus\Documents\My Games\Path of Exile 2\DaD2.filter]
+	(Graphic core) ERROR: Texture [data/textures/icons/AnAudienceWithTheKing.png] do not exist![112ms] Delay status:	Medium
+	(Graphic core) open loot filter[data/base_loot_filter.filter]
+	(Graphic core) _text [data/base_loot_filter.filter]
+	(Graphic core) [info]: @
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) Success: Need remove [24] element of button group list
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [action_rotate_variant]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: @
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [action_rotate_variant]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: @
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) ERROR: Texture [data/textures/icons/Crimson Copper.png] do not exist![38452ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Shields]
+	(Graphic core) _text [Shields]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [action_rotate_variant]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) Success: Need remove [24] element of button group list
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Shields]
+	(Graphic core) _text [Shields]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Boots]
+	(Graphic core) _text [Boots]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Boots]
+	(Graphic core) _text [Boots]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Bows]
+	(Graphic core) _text [Bows]
+	(Graphic core) button offset y[80.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Gloves]
+	(Graphic core) _text [Gloves]
+	(Graphic core) button offset y[80.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Body Armours]
+	(Graphic core) _text [Body Armours]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Body Armours]
+	(Graphic core) _text [Body Armours]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Body Armours]
+	(Graphic core) _text [Body Armours]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Body Armours]
+	(Graphic core) _text [Body Armours]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Body Armours]
+	(Graphic core) _text [Body Armours]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Boots]
+	(Graphic core) _text [Boots]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Spears]
+	(Graphic core) _text [Spears]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Spears]
+	(Graphic core) _text [Spears]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) button name[Spears]
+	(Graphic core) _text [Spears]
+	(Graphic core) button offset y[120.000000]
+	(Graphic core) region size y[172.000000]
+	(Graphic core) new scroll[0.000000]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) ERROR: Texture [data/textures/icons/Crimson Copper.png] do not exist![52963ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) ERROR: Texture [data/textures/icons/Crimson Copper.png] do not exist![22577ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) ERROR: Texture [data/textures/icons/Crimson Copper.png] do not exist![5917ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) ERROR: Texture [data/textures/icons/Crimson Copper.png] do not exist![16952ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) ERROR: Texture [data/textures/icons/Crimson Copper.png] do not exist![43844ms] Delay status:	UNACCEPTABLE!
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]
+	(Graphic core) [info]: call [actions on click list]

@@ -2838,3 +2838,433 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item width"		[value]"1"
 	[tag]"item height"		[value]"1"
 	
+	
+	
+###############################################################
+#________________CoW league section
+###############################################################
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Crimson Iron"
+	[tag]"name RU"			[value]"Алое железо"
+	
+	[tag]"icon path"		[value]"CrimsonIron"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"SanguineIron"
+	[tag]"name RU"			[value]"Кровавое железо"
+	
+	[tag]"icon path"		[value]"SanguineIron"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Sovereign Iron"
+	[tag]"name RU"			[value]"Железо правителя"
+	
+	[tag]"icon path"		[value]"SovereignIron"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Crimson Copper"
+	[tag]"name RU"			[value]"Алая медь"
+	
+	[tag]"icon path"		[value]"Crimson Copper"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Scarlet Hide"
+	[tag]"name RU"			[value]"Алая шкура"
+	
+	[tag]"icon path"		[value]"ScarletHide"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Incurable Hide"
+	[tag]"name RU"			[value]"Неизлечимая шкура"
+	
+	[tag]"icon path"		[value]"IncurableHide"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Undying Hide"
+	[tag]"name RU"			[value]"Шкура нежити"
+	
+	[tag]"icon path"		[value]"UndyingHide"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Crimson Leather"
+	[tag]"name RU"			[value]"Алая шкура"
+	
+	[tag]"icon path"		[value]"CrimsonLeather"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Vermilion Gold"
+	[tag]"name RU"			[value]"Киноварное золото"
+	
+	[tag]"icon path"		[value]"VermilionGold"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Auric Gold"
+	[tag]"name RU"			[value]"Золотая руда"
+	
+	[tag]"icon path"		[value]"AuricGold"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Eternal Gold"
+	[tag]"name RU"			[value]"Золото Вечных"
+	
+	[tag]"icon path"		[value]"EternalGold"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Crimson Silver"
+	[tag]"name RU"			[value]"Алое серебро"
+	
+	[tag]"icon path"		[value]"CrimsonSilver"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Raw Bloodstone"
+	[tag]"name RU"			[value]"Сырой Гелиотроп"
+	
+	[tag]"icon path"		[value]"RawBloodstone"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Bloodvial of Komaki"
+	[tag]"name RU"			[value]"Виал крови Комаки"
+	
+	[tag]"icon path"		[value]"BloodvialOfKomaki"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Bloodvial of Eldra"
+	[tag]"name RU"			[value]"Виал крови Элдри"
+	
+	[tag]"icon path"		[value]"BloodvialOfEldra"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Bloodvial of Rithva"
+	[tag]"name RU"			[value]"Виал крови Ризвы"
+	
+	[tag]"icon path"		[value]"BloodvialOfRithva"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Bloodvial of Sevira"
+	[tag]"name RU"			[value]"Виал крови Севиры"
+	
+	[tag]"icon path"		[value]"BloodvialOfSevira"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"		[value]"Game item"
+	[tag]"exist for"		[value]"PoE2"
+	
+	[tag]"name EN"			[value]"Mark of Silas"
+	[tag]"name RU"			[value]"Метка Силаса"
+	
+	[tag]"icon path"		[value]"MarkOfSilas"
+	[tag]"base class"		[value]"Stackable Currency"
+	
+	[tag]"stack multiplier"	[value]"1"
+	[tag]"max stack size"	[value]"20"
+
+	[tag]"item tag"			[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"		[value]"1"
+			
+	[tag]"worth"			[value]"Rare"
+	
+	[tag]"item width"		[value]"1"
+	[tag]"item height"		[value]"1"
+	
+	

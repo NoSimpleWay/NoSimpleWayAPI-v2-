@@ -119,6 +119,53 @@ ADD_NEW_DATA_ENTITY
 
 
 
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Clasped Sceptre"
+	[tag]"name RU"		[value]"Сжатый скипетр"
+
+	[tag]"icon path"	[value]"DevouringSceptre"
+	[tag]"base class"	[value]"Sceptres"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"item tag"		[value]"World drop"
+	[tag]"item tag"		[value]"Item for caster"
+	[tag]"item tag"		[value]"Have implicit"
+	
+	[tag]"base tier"	[value]"Best"
+	[tag]"base family"	[value]"Basic"
+	[tag]"DAE tier"		[value]"Default"
+		
+	[tag]"worth"		[value]"Trash"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Chronal Sceptre"
+	[tag]"name RU"		[value]"Хроноскипетр"
+
+	[tag]"icon path"	[value]"DevouringSceptre"
+	[tag]"base class"	[value]"Sceptres"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"item tag"		[value]"World drop"
+	[tag]"item tag"		[value]"Item for caster"
+	[tag]"item tag"		[value]"Have implicit"
+	
+	[tag]"base tier"	[value]"Best"
+	[tag]"base family"	[value]"Basic"
+	[tag]"DAE tier"		[value]"Default"
+		
+	[tag]"worth"		[value]"Trash"
 
 ###############################################################
 #________________DISABLED SECTION
@@ -211,32 +258,6 @@ ADD_NEW_DATA_ENTITY
 	[tag]"worth"		[value]"Trash"
 	
 	
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"		[value]"Clasped Sceptre"
-	[tag]"name RU"		[value]"ClaspedSceptre"
-
-	[tag]"icon path"	[value]"DevouringSceptre"
-	[tag]"base class"	[value]"Sceptres"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-	
-	[tag]"item tag"		[value]"World drop"
-	[tag]"item tag"		[value]"Item for caster"
-	[tag]"item tag"		[value]"Have implicit"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-	
-	[tag]"base tier"	[value]"Best"
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-		
-	[tag]"worth"		[value]"Trash"
 
 #DISABLED
 ADD_NEW_DATA_ENTITY

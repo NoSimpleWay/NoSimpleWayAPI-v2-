@@ -11756,8 +11756,10 @@ EWindowMain::EWindowMain()
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/bucklers.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/catalysts.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/charms.txt");
+	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/coin.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/crossbows.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/currency_shards.txt");
+	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/daggers.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/distilled_emotions.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/essences.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/expedition_currency.txt");
@@ -11773,6 +11775,7 @@ EWindowMain::EWindowMain()
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/map_splinters.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/omens.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/one_hand_maces.txt");
+	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/one_hand_swords.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/pinnacle_keys.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/quarterstaves.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/quivers.txt");
@@ -11788,8 +11791,10 @@ EWindowMain::EWindowMain()
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/support_gems.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/tablets.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/talismans.txt");
+	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/traps.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/trial_coins.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/two_hand_maces.txt");
+	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/two_hand_swords.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/uncut.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/vault_keys.txt");
 	ETextParser::data_entity_parse_file("data/DataEntity/PoE2/GameItems/wands.txt");

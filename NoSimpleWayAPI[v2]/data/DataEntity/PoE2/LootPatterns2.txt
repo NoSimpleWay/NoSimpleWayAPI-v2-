@@ -29,7 +29,7 @@ REGISTER_NEW_FILTER_TAG
 target_tag	"item tag"
 tag_cannot_be_configured
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Deleted in Return of the Ancients"
+	DETF_value_key	"Deleted in Conquerors of Wraeclast"
 
 	
 
@@ -71,25 +71,25 @@ generator_mode	MODE_ALL
 REGISTER_NEW_FILTER_TAG
 target_tag	"base class"
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Helmets"
+	DETF_value_key	"Daggers"
 	DETF_localised_attribute_name_EN	"Helmets"
 	DETF_localised_attribute_name_RU	"Шлемы"
 	DETF_color	255	230	204	255
 
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Gloves"
+	DETF_value_key	"Traps"
 	DETF_localised_attribute_name_EN	"Gloves"
 	DETF_localised_attribute_name_RU	"Перчатки"
 	DETF_color	255	230	204	255
 
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Boots"
+	DETF_value_key	"One Hand Swords"
 	DETF_localised_attribute_name_EN	"Boots"
 	DETF_localised_attribute_name_RU	"Сапоги"
 	DETF_color	255	230	204	255
 
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Body Armours"
+	DETF_value_key	"Two Hand Swords"
 	DETF_localised_attribute_name_EN	"Body armours"
 	DETF_localised_attribute_name_RU	"Нательные доспехи"
 	DETF_color	255	230	204	255
@@ -98,120 +98,12 @@ target_tag	"base class"
 	
 
 
-
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Sceptres"
-	DETF_localised_attribute_name_EN	"Sceptres"
-	DETF_localised_attribute_name_RU	"Скипетры"
-	DETF_color	150	200	255	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Wands"
-	DETF_localised_attribute_name_EN	"Wands"
-	DETF_localised_attribute_name_RU	"Жезлы"
-	DETF_color	150	200	255	255
-	
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Staves"
-	DETF_localised_attribute_name_EN	"Staves"
-	DETF_localised_attribute_name_RU	"Посохи"
-	DETF_color	150	200	255	255
-	
-	
-	
-	
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"One Hand Maces"
-	DETF_localised_attribute_name_EN	"One hand maces"
-	DETF_localised_attribute_name_RU	"Одноручные дубины"
-	DETF_color	255	200	200	255
-	
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Two Hand Maces"
-	DETF_localised_attribute_name_EN	"Two hand maces"
-	DETF_localised_attribute_name_RU	"Двуручные дубины"
-	DETF_color	255	200	200	255
-	
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Quarterstaves"
-	DETF_localised_attribute_name_EN	"Quarterstaves"
-	DETF_localised_attribute_name_RU	"Боевые посохи"
-	DETF_color	255	200	200	255
-
-
-
-
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Bows"
-	DETF_localised_attribute_name_EN	"Bows"
-	DETF_localised_attribute_name_RU	"Луки"
-	DETF_color	150	255	200	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Spears"
-	DETF_localised_attribute_name_EN	"Spears"
-	DETF_localised_attribute_name_RU	"Копья"
-	DETF_color	150	255	200	255
-	
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Bucklers"
-	DETF_localised_attribute_name_EN	"Bucklers"
-	DETF_localised_attribute_name_RU	"Баклеры"
-	DETF_color	150	255	200	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Crossbows"
-	DETF_localised_attribute_name_EN	"Crossbows"
-	DETF_localised_attribute_name_RU	"Арбалеты"
-	DETF_color	150	255	200	255
-
-
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Shields"
-	DETF_localised_attribute_name_EN	"Shields"
-	DETF_localised_attribute_name_RU	"Щиты"
-	DETF_color	150	200	255	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Foci"
-	DETF_localised_attribute_name_EN	"Focus"
-	DETF_localised_attribute_name_RU	"Фокус"
-	DETF_color	150	200	255	255
-
-
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Rings"
-	DETF_localised_attribute_name_EN	"Rings"
-	DETF_localised_attribute_name_RU	"Кольца"
-	DETF_color	255	255	100	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Amulets"
-	DETF_localised_attribute_name_EN	"Amulets"
-	DETF_localised_attribute_name_RU	"Амулеты"
-	DETF_color	255	255	100	255
-
-
 REGISTER_NEW_FILTER_TAG
 	target_tag	"exist for"
 	tag_cannot_be_configured
 
 	REGISTER_NEW_SUITABLE_VALUES
 	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
 	DETF_color	255	230	204	255
 	
 	
@@ -239,16 +131,16 @@ tag_cannot_be_configured
 
 #VAAL CURRENCY
 REGISTER_NEW_PATTERN
-name_EN	"New Vaal currency"
-name_RU	"Новая валюта Ваал"
-icon	"data/textures/icons/VaalCatalysingInfuser.png"
+name_EN	"New currency"
+name_RU	"Новая валюта"
+icon	"data/textures/icons/SovereignIron.png"
 target_game	"PoE2"
 
 activate_attribute_group_by_name	"Quantity"
 
 tag	"Game item"
 min_y	"100"
-named_id	"new content(ancient)"
+named_id	"new content(CoW)"
 
 
 
@@ -281,14 +173,6 @@ REGISTER_NEW_FILTER_TAG
 	
 	
 	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Vaal currency"
-	DETF_color	255	200	200	255
-	
-	
 	
 
 	
@@ -297,7 +181,7 @@ REGISTER_NEW_FILTER_TAG
 	tag_cannot_be_configured
 
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
+	DETF_value_key	"Introduced: Conquerors of Wraeclast"
 	DETF_color	255	230	204	255
 	
 	
@@ -324,654 +208,6 @@ tag_cannot_be_configured
 
 	REGISTER_NEW_BANNED_VALUES
 	DETF_value_key	"Essences"
-	DETF_color	255	128	64	255
-	
-	
-
-
-
-#NEW CATALYSTS
-REGISTER_NEW_PATTERN
-name_EN	"New catalysts"
-name_RU	"Новые катализаторы"
-icon	"data/textures/icons/RefinedSkitteringCatalyst.png"
-target_game	"PoE2"
-
-activate_attribute_group_by_name	"Quantity"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Stackable Currency"
-	DETF_color	255	230	204	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Currency"
-	DETF_color	255	230	204	255
-
-
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Catalyst item"
-	DETF_color	255	200	200	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Essences"
-	DETF_color	255	128	64	255
-	
-	
-
-
-
-
-
-#NEW EMOTIONS
-REGISTER_NEW_PATTERN
-name_EN	"New emotions"
-name_RU	"Новые эмоции"
-icon	"data/textures/icons/AncientLiquidParanoia.png"
-target_game	"PoE2"
-
-activate_attribute_group_by_name	"Quantity"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Stackable Currency"
-	DETF_color	255	230	204	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Currency"
-	DETF_color	255	230	204	255
-
-
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Distilled emotion"
-	DETF_color	255	200	200	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Essences"
-	DETF_color	255	128	64	255
-	
-	
-
-
-
-#NEW EXPEDITION CURRENCY
-REGISTER_NEW_PATTERN
-name_EN	"New Expedition currency"
-name_RU	"Новые валюта Экспедиции"
-icon	"data/textures/icons/ShatteredTriskelion.png"
-target_game	"PoE2"
-
-activate_attribute_group_by_name	"Quantity"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Stackable Currency"
-	DETF_color	255	230	204	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Currency"
-	DETF_color	255	230	204	255
-
-
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	
-	REGISTER_NEW_SUITABLE_VALUES
-		DETF_value_key	"Expedition currency"
-		DETF_localised_attribute_name_EN	"Expedition currency"
-		DETF_localised_attribute_name_RU	"Валюта экспедиции"
-		DETF_color	255	230	204	255
-		
-		
-		REGISTER_NEW_SUITABLE_VALUES
-		DETF_value_key	"Crest circle"
-		DETF_localised_attribute_name_EN	"Crest circle"
-		DETF_localised_attribute_name_RU	"Знаки"
-		DETF_color	255	230	204	255
-	
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Essences"
-	DETF_color	255	128	64	255
-	
-	
-
-
-#NEW ABYSS BONES
-REGISTER_NEW_PATTERN
-name_EN	"New Abyss bones"
-name_RU	"Новые кости Бездны"
-icon	"data/textures/icons/AlteredCollarbone.png"
-target_game	"PoE2"
-
-activate_attribute_group_by_name	"Quantity"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Stackable Currency"
-	DETF_color	255	230	204	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Currency"
-	DETF_color	255	230	204	255
-
-
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Abyss bone"
-	DETF_color	255	200	200	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Essences"
-	DETF_color	255	128	64	255
-	
-	
-#NEW LEAGUE CURRENCY
-REGISTER_NEW_PATTERN
-name_EN	"New league currency"
-name_RU	"Новая валюта лиги"
-icon	"data/textures/icons/ExpansiveAlloy.png"
-target_game	"PoE2"
-
-activate_attribute_group_by_name	"Quantity"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Stackable Currency"
-	DETF_color	255	230	204	255
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Currency"
-	DETF_color	255	230	204	255
-
-
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	
-	REGISTER_NEW_SUITABLE_VALUES
-		DETF_value_key	"Verisium"
-		DETF_localised_attribute_name_EN	"Verisium"
-		DETF_localised_attribute_name_RU	"Веризий"
-		DETF_color	100	220	255	255
-		
-	REGISTER_NEW_SUITABLE_VALUES
-		DETF_value_key	"Alloys"
-		DETF_localised_attribute_name_EN	"Alloys"
-		DETF_localised_attribute_name_RU	"Сплавы"
-		DETF_color	255	220	100	255
-	
-	REGISTER_NEW_SUITABLE_VALUES
-		DETF_value_key	"Ore"
-		DETF_localised_attribute_name_EN	"Ores"
-		DETF_localised_attribute_name_RU	"Руды"
-		DETF_color	255	220	220	255
-	
-	REGISTER_NEW_SUITABLE_VALUES
-		DETF_value_key	"Flux"
-		DETF_localised_attribute_name_EN	"Flux"
-		DETF_localised_attribute_name_RU	"Расплавы"
-		DETF_color	255	220	220	255
-	
-	REGISTER_NEW_SUITABLE_VALUES
-		DETF_value_key	"Thaumaturgic flux"
-		DETF_localised_attribute_name_EN	"Thaumaturgic flux"
-		DETF_localised_attribute_name_RU	"Волшебные расплавы"
-		DETF_color	255	220	220	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Essences"
-	DETF_color	255	128	64	255
-	
-	
-
-
-
-
-
-#NEW SKILL GEMS
-REGISTER_NEW_PATTERN
-name_EN	"New skill gems"
-name_RU	"Новые камни умений"
-icon	"data/textures/icons/UncutGem.png"
-target_game	"PoE2"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Skill gems"
-	DETF_color	255	230	204	255
-
-
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-	
-	
-
-
-#NEW SUPPORT GEMS
-REGISTER_NEW_PATTERN
-name_EN	"New support gems"
-name_RU	"Новые камни поддержки"
-icon	"data/textures/icons/UncutGem.png"
-target_game	"PoE2"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Support gems"
-	DETF_color	255	230	204	255
-
-
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
 	DETF_color	255	128	64	255
 	
 	
@@ -988,7 +224,7 @@ target_game	"PoE2"
 
 tag	"Game item"
 min_y	"100"
-named_id	"new content(ancient)"
+named_id	"new content(CoW)"
 
 
 
@@ -1107,80 +343,7 @@ REGISTER_NEW_FILTER_TAG
 	tag_cannot_be_configured
 
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-	
-	
-
-
-
-
-#NEW FRAGMENTS
-REGISTER_NEW_PATTERN
-name_EN	"New fragments"
-name_RU	"Новые фрагменты"
-icon	"data/textures/icons/TheTriskelionReforged.png"
-target_game	"PoE2"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Map Fragments"
-	DETF_color	255	230	204	2
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
+	DETF_value_key	"Introduced: Conquerors of Wraeclast"
 	DETF_color	255	230	204	255
 	
 	
@@ -1220,7 +383,7 @@ target_game	"PoE2"
 
 tag	"Game item"
 min_y	"100"
-named_id	"new content(ancient)"
+named_id	"new content(CoW)"
 
 
 
@@ -1254,7 +417,7 @@ REGISTER_NEW_FILTER_TAG
 	tag_cannot_be_configured
 
 	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
+	DETF_value_key	"Introduced: Conquerors of Wraeclast"
 	DETF_color	255	230	204	255
 	
 	
@@ -1280,231 +443,6 @@ tag_cannot_be_configured
 	DETF_color	255	128	64	255
 	
 	
-
-
-
-
-
-
-#NEW OMENS
-REGISTER_NEW_PATTERN
-name_EN	"New Omens"
-name_RU	"Новые Омены"
-icon	"data/textures/icons/UhtredsSaga.png"
-target_game	"PoE2"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Omen"
-	DETF_color	255	230	204	2
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-	
-	
-
-
-
-
-
-#WOMBGIFTS
-REGISTER_NEW_PATTERN
-name_EN	"Wombgifts"
-name_RU	"Дары утробы"
-icon	"data/textures/icons/Wombgift.png"
-target_game	"PoE2"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Wombgifts"
-	DETF_color	255	230	204	2
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-	
-	
-
-
-
-
-
-#TABLETS
-REGISTER_NEW_PATTERN
-name_EN	"New tablets"
-name_RU	"Новые таблички"
-icon	"data/textures/icons/IrradiatedTablet.png"
-target_game	"PoE2"
-
-tag	"Game item"
-min_y	"100"
-named_id	"new content(ancient)"
-
-
-
-REGISTER_NEW_GENERATOR
-generations_count	1
-random_selection_count	1
-generator_mode	MODE_ALL
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"base class"
-tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Tablet"
-	DETF_color	255	230	204	2
-
-REGISTER_NEW_FILTER_TAG
-	target_tag	"exist for"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"PoE2"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-REGISTER_NEW_FILTER_TAG
-	target_tag	"item tag"
-	tag_cannot_be_configured
-
-	REGISTER_NEW_SUITABLE_VALUES
-	DETF_value_key	"Introduced: Return of the Ancients"
-	DETF_color	255	230	204	255
-	
-	
-	
-
-	
-
-
-REGISTER_NEW_FILTER_TAG
-target_tag	"item tag"
-tag_cannot_be_configured
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Deleted"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Hidden item"
-	DETF_color	255	128	64	255
-
-	REGISTER_NEW_BANNED_VALUES
-	DETF_value_key	"Renamed item"
-	DETF_color	255	128	64	255
-	
-	
-
-
 
 
 

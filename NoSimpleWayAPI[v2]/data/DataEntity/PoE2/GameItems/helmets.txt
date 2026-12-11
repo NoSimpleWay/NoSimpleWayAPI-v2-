@@ -230,6 +230,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	[tag]"worth"	[value]"Trash"
 
 
@@ -256,6 +260,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1127,6 +1135,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1153,6 +1165,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1345,6 +1361,35 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"name EN"	[value]"Armoured Cap"
 	[tag]"name RU"	[value]"Защитный капюшон"
+
+	[tag]"icon path"	[value]"ShabbyHood"
+	[tag]"base class"	[value]"Helmets"
+
+
+	[tag]"base evasion min"	[value]"222"
+	[tag]"base evasion max"	[value]"222"
+	[tag]"UNDEFINED"	[value]"Level 65, 118 Dex"	
+	
+	[tag]"item tag"		[value]"Always unique"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Plumed Cap"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"2"
+	
+	[tag]"usability"		[value]"Unique"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Evasion"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Plumed Cap"
+	[tag]"name RU"	[value]"<Plumed Cap>"
 
 	[tag]"icon path"	[value]"ShabbyHood"
 	[tag]"base class"	[value]"Helmets"
@@ -2475,6 +2520,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -2504,6 +2553,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -3348,6 +3401,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	[tag]"worth"	[value]"Trash"
 
 
@@ -3383,6 +3440,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -3761,6 +3822,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -3791,6 +3856,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -4650,6 +4719,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Evasion/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -4680,6 +4753,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Evasion/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 

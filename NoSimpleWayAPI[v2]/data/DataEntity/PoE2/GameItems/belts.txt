@@ -328,3 +328,38 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"worth"		[value]"Best"
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Loaded Belt"
+	[tag]"name RU"		[value]"Заряженный ремень"
+
+	[tag]"icon path"	[value]"LoadedBelt"
+	[tag]"base class"	[value]"Belts"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"1"
+
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"usability"	[value]"Popular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"base family"	[value]"Basic"
+	[tag]"DAE tier"		[value]"Default"
+	
+	[tag]"worth"		[value]"Best"
+	

@@ -536,3 +536,41 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Scarlet Pendant"
+	[tag]"name RU"		[value]"Багровый кулон"
+
+	[tag]"icon path"	[value]"ScarletPendant"
+	[tag]"base class"	[value]"Amulets"
+	
+	
+	[tag]"usability"	[value]"Popular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"4"
+	
+	
+	

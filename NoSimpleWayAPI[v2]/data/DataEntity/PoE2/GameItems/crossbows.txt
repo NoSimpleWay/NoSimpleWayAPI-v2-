@@ -280,6 +280,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item width"	[value]"2"
 	[tag]"item height"	[value]"4"
 	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	
 	
@@ -313,6 +316,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	[tag]"worth"		[value]"Trash"
 
 	
@@ -333,6 +339,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"4"
 	
 
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 	
 	
 	
@@ -1298,6 +1307,166 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"		[value]"Always unique"
 		
 	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+	
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	
+	
+###############################################################
+#________________CoW league section
+###############################################################
+
+	
+	
+	
+	
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Intricate Crossbow"
+	[tag]"name RU"		[value]"Искусный самострел"
+
+	[tag]"icon path"	[value]"BombardCrossbow"
+	[tag]"base class"	[value]"Crossbows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Rare"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Infernal Crossbow"
+	[tag]"name RU"		[value]"Адский самострел"
+
+	[tag]"icon path"	[value]"BombardCrossbow"
+	[tag]"base class"	[value]"Crossbows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Rare"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Extravagant Crossbow"
+	[tag]"name RU"		[value]"Вычурный самострел"
+
+	[tag]"icon path"	[value]"BombardCrossbow"
+	[tag]"base class"	[value]"Crossbows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Rare"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Conscripted Instrument"
+	[tag]"name RU"		[value]"Самострел ополченца"
+
+	[tag]"icon path"	[value]"BombardCrossbow"
+	[tag]"base class"	[value]"Crossbows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Cumbrous Crossbow"
+	[tag]"name RU"		[value]"Громоздкий самострел"
+
+	[tag]"icon path"	[value]"BombardCrossbow"
+	[tag]"base class"	[value]"Crossbows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Dedalian Crossbow"
+	[tag]"name RU"		[value]"Дедалов самострел"
+
+	[tag]"icon path"	[value]"BombardCrossbow"
+	[tag]"base class"	[value]"Crossbows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Esoteric Crossbow"
+	[tag]"name RU"		[value]"Экзотический самострел"
+
+	[tag]"icon path"	[value]"BombardCrossbow"
+	[tag]"base class"	[value]"Crossbows"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
 	
 	
 	[tag]"usability"		[value]"Popular"

@@ -316,6 +316,30 @@ ADD_NEW_DATA_ENTITY
 	[tag]"icon path"	[value]"class_two_hand_sword"
 	
 	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Base Class"
+
+	[tag]"name EN"		[value]"Traps"
+	[tag]"name RU"		[value]"ловушки"
+	
+	[tag]"short name"	[value]"Trap"
+	
+	[tag]"max rune sockets"	[value]"1"
+	
+	[tag]"can be"		[value]"Synthesised"
+	[tag]"can be"		[value]"Fractured"
+	[tag]"can be"		[value]"Corrupted"
+	[tag]"can be"		[value]"Mirrored"
+	[tag]"can be"		[value]"Enchanted"
+	[tag]"can be"		[value]"Replica"
+	[tag]"can be"		[value]"Quality"
+	[tag]"can be"		[value]"Influenced"
+	
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"icon path"	[value]"BearTrap"
+	
+	
 	
 	
 	
@@ -724,6 +748,90 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"icon path"	[value]"class_shields"
+	
+	
+	
+#########################	
+#	NEW SHIELD BASES	#
+#########################
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Base Class"
+
+	[tag]"name EN"		[value]"Tower Shields"
+	[tag]"name RU"		[value]"Башенные щиты"
+	
+	[tag]"short name"	[value]"Tower Shield"
+	
+	[tag]"max sockets"	[value]"3"
+	[tag]"max rune sockets"	[value]"2"
+	
+	[tag]"can be"		[value]"Synthesised"
+	[tag]"can be"		[value]"Fractured"
+	[tag]"can be"		[value]"Corrupted"
+	[tag]"can be"		[value]"Mirrored"
+	[tag]"can be"		[value]"Enchanted"
+	[tag]"can be"		[value]"Replica"
+	[tag]"can be"		[value]"Quality"
+	[tag]"can be"		[value]"Procentile"
+	[tag]"can be"		[value]"Influenced"
+
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"icon path"	[value]"StoneTowerShield"
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Base Class"
+
+	[tag]"name EN"		[value]"Crest Shields"
+	[tag]"name RU"		[value]"Гербовые щиты"
+	
+	[tag]"short name"	[value]"Crest Shield"
+	
+	[tag]"max sockets"	[value]"3"
+	[tag]"max rune sockets"	[value]"2"
+	
+	[tag]"can be"		[value]"Synthesised"
+	[tag]"can be"		[value]"Fractured"
+	[tag]"can be"		[value]"Corrupted"
+	[tag]"can be"		[value]"Mirrored"
+	[tag]"can be"		[value]"Enchanted"
+	[tag]"can be"		[value]"Replica"
+	[tag]"can be"		[value]"Quality"
+	[tag]"can be"		[value]"Procentile"
+	[tag]"can be"		[value]"Influenced"
+
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"icon path"	[value]"BlazonCrestShield"
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Base Class"
+
+	[tag]"name EN"		[value]"Targes"
+	[tag]"name RU"		[value]"Тарджеты"
+	
+	[tag]"short name"	[value]"Targe"
+	
+	[tag]"max sockets"	[value]"3"
+	[tag]"max rune sockets"	[value]"2"
+	
+	[tag]"can be"		[value]"Synthesised"
+	[tag]"can be"		[value]"Fractured"
+	[tag]"can be"		[value]"Corrupted"
+	[tag]"can be"		[value]"Mirrored"
+	[tag]"can be"		[value]"Enchanted"
+	[tag]"can be"		[value]"Replica"
+	[tag]"can be"		[value]"Quality"
+	[tag]"can be"		[value]"Procentile"
+	[tag]"can be"		[value]"Influenced"
+
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"icon path"	[value]"HardwoodTarge"
 	
 	
 	
@@ -1832,4 +1940,15 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE1"
 
 	[tag]"icon path"	[value]"Chart"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Base Class"
+
+	[tag]"name EN"		[value]"Coin"
+	[tag]"name RU"		[value]"Монета"
+	
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"icon path"	[value]"MarkOfSilas"
 	

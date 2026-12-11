@@ -1,0 +1,438 @@
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Crescent Dagger"
+	[tag]"name RU"		[value]"Серповидный кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Glass Shank"
+	[tag]"name RU"		[value]"Осколок стекла"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Crone Knife"
+	[tag]"name RU"		[value]"Старый нож"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Simple Dagger"
+	[tag]"name RU"		[value]"Простой нож"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Skinning Knife"
+	[tag]"name RU"		[value]"Нож свежевателя"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Moon Dagger"
+	[tag]"name RU"		[value]"Лунный кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Engraved Knife"
+	[tag]"name RU"		[value]"Гравированный кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Obsidian Dagger"
+	[tag]"name RU"		[value]"Обсидиановый кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Bloodletting Dagger"
+	[tag]"name RU"		[value]"Кинжал кровопускателя"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Mail Breaker"
+	[tag]"name RU"		[value]"Разбиватель доспехов"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Phantom Kris"
+	[tag]"name RU"		[value]"Фантомный крис"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Parrying Dagger"
+	[tag]"name RU"		[value]"Парирующий клинок"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Charged Dirk"
+	[tag]"name RU"		[value]"Заряженный кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Cinquedea"
+	[tag]"name RU"		[value]"Чинквендея(?)"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Hexed Blade"
+	[tag]"name RU"		[value]"Заколдованный клинок"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Honed Dagger"
+	[tag]"name RU"		[value]"Заточеный кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Ornate Knife"
+	[tag]"name RU"		[value]"Украшенный кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Midnight Dirk"
+	[tag]"name RU"		[value]"Полуночный клинок"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Ritual Dagger"
+	[tag]"name RU"		[value]"Ритуальынй кинжал"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Plate Piercer"
+	[tag]"name RU"		[value]"Пробиватель лат"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"11111111111"
+	[tag]"name RU"		[value]"22222222222"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Spectral Kris"
+	[tag]"name RU"		[value]"Призрачный клинок"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Storm Dagger"
+	[tag]"name RU"		[value]"Кинжал штормов"
+
+	[tag]"icon path"	[value]"Ezomyte_Dagger_inventory_icon"
+	[tag]"base class"	[value]"Daggers"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+	
+	[tag]"drop level"	[value]"1"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+	

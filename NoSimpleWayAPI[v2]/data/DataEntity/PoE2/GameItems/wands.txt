@@ -5,7 +5,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Withered Wand"
-	[tag]"name RU"		[value]"”в€дший жезл"
+	[tag]"name RU"		[value]"Увядший жезл"
 
 	[tag]"icon path"	[value]"WitheredWand"
 	[tag]"base class"	[value]"Wands"
@@ -24,7 +24,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Attuned Wand"
-	[tag]"name RU"		[value]"¬ыт€гивающий жезл"
+	[tag]"name RU"		[value]"Вытягивающий жезл"
 
 	[tag]"icon path"	[value]"AttunedWand"
 	[tag]"base class"	[value]"Wands"
@@ -43,7 +43,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Bone Wand"
-	[tag]"name RU"		[value]" ост€ной жезл"
+	[tag]"name RU"		[value]"Костяной жезл"
 
 	[tag]"icon path"	[value]"BoneWand"
 	[tag]"base class"	[value]"Wands"
@@ -64,7 +64,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Siphoning Wand"
-	[tag]"name RU"		[value]"ѕереливающий жезл"
+	[tag]"name RU"		[value]"Переливающий жезл"
 
 	[tag]"icon path"	[value]"SiphonicWand"
 	[tag]"base class"	[value]"Wands"
@@ -83,7 +83,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Volatile Wand"
-	[tag]"name RU"		[value]"Ќестабильный жезл"
+	[tag]"name RU"		[value]"Нестабильный жезл"
 
 	[tag]"icon path"	[value]"VolatileWand"
 	[tag]"base class"	[value]"Wands"
@@ -102,7 +102,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Galvanic Wand"
-	[tag]"name RU"		[value]"Ёлектризующий жезл"
+	[tag]"name RU"		[value]"Электризующий жезл"
 
 	[tag]"icon path"	[value]"GalvanicWand"
 	[tag]"base class"	[value]"Wands"
@@ -122,7 +122,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Dueling Wand"
-	[tag]"name RU"		[value]"ƒуэльный жезл"
+	[tag]"name RU"		[value]"Дуэльный жезл"
 
 	[tag]"icon path"	[value]"UndefinedWand"
 	[tag]"base class"	[value]"Wands"
@@ -137,7 +137,43 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"3"
 
 
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
 
+	[tag]"name EN"		[value]"Frigid Wand"
+	[tag]"name RU"		[value]"Хладный жезл"
+
+	[tag]"icon path"	[value]"WitheredWand"
+	[tag]"base class"	[value]"Wands"
+	
+	[tag]"item tag"		[value]"Have implicit"
+	
+	[tag]"base tier"	[value]"Best"
+	[tag]"DAE tier"		[value]"Default"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
+
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Searing Wand"
+	[tag]"name RU"		[value]"Обжигающий жезл"
+
+	[tag]"icon path"	[value]"WitheredWand"
+	[tag]"base class"	[value]"Wands"
+	
+	[tag]"item tag"		[value]"Have implicit"
+	
+	[tag]"base tier"	[value]"Best"
+	[tag]"DAE tier"		[value]"Default"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"3"
 	
 
 	
@@ -162,24 +198,7 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"		[value]"Frigid Wand"
-	[tag]"name RU"		[value]"’ладный жезл"
-
-	[tag]"icon path"	[value]"WitheredWand"
-	[tag]"base class"	[value]"Wands"
-	
-	[tag]"item tag"		[value]"Have implicit"
-	[tag]"item tag"		[value]"Hidden item"
-	
-	[tag]"base tier"	[value]"Best"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"item width"	[value]"1"
-	[tag]"item height"	[value]"3"
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"

@@ -233,6 +233,9 @@ ADD_NEW_DATA_ENTITY
 		
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"item width"	[value]"2"
 	[tag]"item height"	[value]"4"
@@ -256,6 +259,9 @@ ADD_NEW_DATA_ENTITY
 		
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"item width"	[value]"2"
 	[tag]"item height"	[value]"4"
@@ -281,6 +287,9 @@ ADD_NEW_DATA_ENTITY
 		
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
 
 	[tag]"item width"	[value]"2"
 	[tag]"item height"	[value]"4"
@@ -440,6 +449,132 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"name EN"		[value]"Aegis Quarterstaff"
 	[tag]"name RU"		[value]"Боевой посох эгиды"
+
+
+	
+
+	[tag]"icon path"	[value]"BarrierQuarterstaff"
+	[tag]"base class"	[value]"Quarterstaves"
+	
+	[tag]"item tag"		[value]"Have implicit"
+		
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	
+	
+	
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Pious Quarterstaff"
+	[tag]"name RU"		[value]"Благой посох"
+
+
+	
+
+	[tag]"icon path"	[value]"BarrierQuarterstaff"
+	[tag]"base class"	[value]"Quarterstaves"
+	
+	[tag]"item tag"		[value]"Have implicit"
+		
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Anima Quarterstaff"
+	[tag]"name RU"		[value]"Посох анимы"
+
+
+	
+
+	[tag]"icon path"	[value]"BarrierQuarterstaff"
+	[tag]"base class"	[value]"Quarterstaves"
+	
+	[tag]"item tag"		[value]"Have implicit"
+		
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Graceful Quarterstaff"
+	[tag]"name RU"		[value]"Изящный боевой посох"
+
+
+	
+
+	[tag]"icon path"	[value]"BarrierQuarterstaff"
+	[tag]"base class"	[value]"Quarterstaves"
+	
+	[tag]"item tag"		[value]"Have implicit"
+		
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+	
+	
+	
+	
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Wyrm Quarterstaff"
+	[tag]"name RU"		[value]"<Wyrm Quarterstaff>"
+
+
+	
+
+	[tag]"icon path"	[value]"BarrierQuarterstaff"
+	[tag]"base class"	[value]"Quarterstaves"
+	
+	[tag]"item tag"		[value]"Have implicit"
+		
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Aeonic Quarterstaff"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"4"
+	
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Aeonic Quarterstaff"
+	[tag]"name RU"		[value]"<Aeonic Quarterstaff>"
 
 
 	

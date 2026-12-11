@@ -952,6 +952,34 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Jagged Ground I"
+	[tag]"name RU"	[value]"<Jagged Ground I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"		[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Jagged Ground"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -968,8 +996,6 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"		[value]"Support Gems"
-	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Jagged Ground I"
 	
 	
 	
@@ -978,6 +1004,11 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -1003,6 +1034,14 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
@@ -1020,12 +1059,43 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Support Gems"
 	
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Tectonic Ground"
+	
 	
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Tectonic Ground"
+	[tag]"name RU"	[value]"Тектоническая земля"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
 	
 	
 	
@@ -1502,12 +1572,50 @@ ADD_NEW_DATA_ENTITY
 	[tag]"worth"	[value]"Trash"
 	
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Brutality III"
 	[tag]"name RU"	[value]"<Brutality III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Pure Brutality"
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Pure Brutality"
+	[tag]"name RU"	[value]"Чистая жестокость"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -1698,12 +1806,47 @@ ADD_NEW_DATA_ENTITY
 	[tag]"worth"	[value]"Trash"
 	
 	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Eternal Flame III"
 	[tag]"name RU"	[value]"<Eternal Flame III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Inferno"
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Inferno"
+	[tag]"name RU"	[value]"Инферно"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -1721,6 +1864,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
 	
 	
 	
@@ -2520,12 +2665,47 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Elemental Armament III"
 	[tag]"name RU"	[value]"<Elemental Armament III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Elemental Conflux"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Elemental Conflux"
+	[tag]"name RU"	[value]"<Elemental Conflux>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -2543,6 +2723,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
 	
 	
 	
@@ -3135,8 +3317,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Nova Projectiles"
-	[tag]"name RU"	[value]"<Elemental Weakness>"
+	[tag]"name EN"	[value]"Nova Projectiles I"
+	[tag]"name RU"	[value]"<Nova Projectiles I>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -3148,8 +3330,11 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"		[value]"Support Gems"
 	
 	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Nova Projectiles I"
+	[tag]"renamed to"	[value]"Nova Projectiles"
 	
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Nova Projectiles"
 	
 	
 
@@ -3158,12 +3343,16 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Nova Projectiles I"
-	[tag]"name RU"	[value]"<Elemental Weakness>"
+	[tag]"name EN"	[value]"Nova Projectiles"
+	[tag]"name RU"	[value]"<Nova Projectiles>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -3171,8 +3360,9 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-	[tag]"item tag"		[value]"Introduced: The last of the druids"
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"		[value]"Support Gems"
+
 	
 	
 	
@@ -3181,6 +3371,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
 	
 	
 	
@@ -3306,8 +3500,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Blind"
-	[tag]"name RU"	[value]"<Blind>"
+	[tag]"name EN"	[value]"Blind I"
+	[tag]"name RU"	[value]"Ослепление I"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -3317,8 +3511,9 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"		[value]"Support Gems"
+	
 	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Blind I"
+	[tag]"renamed to"	[value]"Surprise Attack"
 	
 	
 	
@@ -3332,8 +3527,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Blind I"
-	[tag]"name RU"	[value]"<Blind I>"
+	[tag]"name EN"	[value]"Surprise Attack"
+	[tag]"name RU"	[value]"Внезапная атака"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -3351,6 +3546,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
 	
 	
 	
@@ -3372,17 +3569,15 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Support Gems"
 	
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Blinding Potency"
+	
 	
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
-	
-	
-	
-	
-	
 	
 	
 	
@@ -3394,8 +3589,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Acceleration"
-	[tag]"name RU"	[value]"<Acceleration>"
+	[tag]"name EN"	[value]"Blinding Potency"
+	[tag]"name RU"	[value]"Ослепляющая мощь"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -3403,18 +3598,30 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"		[value]"Support Gems"
-	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Projectile Acceleration I"
-	
-	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
 	
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -3432,6 +3639,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Projectile Acceleration"
 	
 	
 
@@ -3439,6 +3648,42 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Projectile Acceleration"
+	[tag]"name RU"	[value]"<Projectile Acceleration>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"		[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -3456,6 +3701,33 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Phasing"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Phasing"
+	[tag]"name RU"	[value]"<Phasing>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
 	
 	
 
@@ -3463,6 +3735,13 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -3498,33 +3777,6 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-	
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Deceleration"
-	[tag]"name RU"	[value]"<Deceleration>"
-
-	[tag]"icon path"	[value]"SuppotGem(PoE2)"
-	[tag]"base class"	[value]"Support Gems"
-	
-	
-	
-	
-	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"		[value]"Support Gems"
-	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Projectile Deceleration I"
-	
-	
-	
-
-	[tag]"item width"	[value]"1"
-	[tag]"item height"	[value]"1"
-
-	[tag]"worth"	[value]"Trash"
-	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
@@ -3541,6 +3793,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Heavy Projectiles I"
+	
 	
 	
 
@@ -3548,6 +3803,42 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Heavy Projectiles I"
+	[tag]"name RU"	[value]"<Heavy Projectiles I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"		[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -3569,6 +3860,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Heavy Projectiles II"
+	
 	
 	
 
@@ -3576,6 +3870,101 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+		
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Heavy Projectiles II"
+	[tag]"name RU"	[value]"<Heavy Projectiles II>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Overcharge"
+	[tag]"name RU"	[value]"<Overcharge>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Overamplification"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+		
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Overamplification"
+	[tag]"name RU"	[value]"<Overamplification>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -3700,31 +4089,7 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Pin"
-	[tag]"name RU"	[value]"<Pin>"
-
-	[tag]"icon path"	[value]"SuppotGem(PoE2)"
-	[tag]"base class"	[value]"Support Gems"
 	
-	
-	
-	
-	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"		[value]"Support Gems"
-	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Pin I"
-	
-	
-	
-
-	[tag]"item width"	[value]"1"
-	[tag]"item height"	[value]"1"
-
-	[tag]"worth"	[value]"Trash"
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -3743,12 +4108,53 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Support Gems"
 	
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Pin"
+	
+	
 	
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Pin"
+	[tag]"name RU"	[value]"<Pin>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"		[value]"Support Gems"
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -4026,12 +4432,41 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Bounty I"
 	[tag]"name RU"	[value]"<Bounty I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Bounty"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Bounty"
+	[tag]"name RU"	[value]"<Bounty>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -4049,6 +4484,12 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -4570,12 +5011,46 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Crescendo III"
 	[tag]"name RU"	[value]"<Crescendo III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Ancestral Crescendo"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Ancestral Crescendo"
+	[tag]"name RU"	[value]"<Ancestral Crescendo>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -4593,6 +5068,12 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -4825,12 +5306,50 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Swift Affliction III"
 	[tag]"name RU"	[value]"<Swift Affliction III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Acute Affliction"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Acute Affliction"
+	[tag]"name RU"	[value]"<Acute Affliction>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -4848,6 +5367,13 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -5397,6 +5923,7 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"		[value]"Support Gems"
+	
 	[tag]"item tag"		[value]"Renamed item"
 	[tag]"renamed to"	[value]"Shock Conduction"
 	
@@ -5408,12 +5935,51 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Shock Conduction"
 	[tag]"name RU"	[value]"<Shock Conduction>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Shock Conduction I"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Shock Conduction I"
+	[tag]"name RU"	[value]"<Shock Conduction I>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -5439,13 +6005,43 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Shock Conduction"
-	[tag]"name RU"	[value]"<Elemental Weakness>"
+	[tag]"name EN"	[value]"Ambush"
+	[tag]"name RU"	[value]"<Ambush>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Find Weakness"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Find Weakness"
+	[tag]"name RU"	[value]"<Find Weakness>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -5455,9 +6051,7 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"		[value]"Support Gems"
-	
-	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Shock Conduction I"
+
 	
 	
 	
@@ -5468,34 +6062,18 @@ ADD_NEW_DATA_ENTITY
 	[tag]"worth"	[value]"Trash"
 	
 	
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-	
-	[tag]"name EN"		[value]"Shock Conduction I"
-	[tag]"name RU"		[value]"Проводник шока I"
-
-	[tag]"icon path"	[value]"SuppotGem(PoE2)"
-	[tag]"base class"	[value]"Support Gems"
-	
-	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Shock Conduction"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Return of the Ancients"
 	
 	
 	
-	[tag]"item tag"		[value]"Introduced: The last of the druids"
-	[tag]"item tag"		[value]"Support Gems"
 	
 	
 	
-
-	[tag]"item width"	[value]"1"
-	[tag]"item height"	[value]"1"
-
-	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -6354,12 +6932,54 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Rapid Casting III"
 	[tag]"name RU"	[value]"<Rapid Casting III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Shifting Rapid Casting"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Shifting Rapid Casting"
+	[tag]"name RU"	[value]"<Shifting Rapid Casting>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -6377,6 +6997,221 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Galvanic Shards"
+	[tag]"name RU"	[value]"<Galvanic Shards>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Shockburst Shards"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Shockburst Shards"
+	[tag]"name RU"	[value]"<Shockburst Shards>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Shockburst Shards"
+	[tag]"name RU"	[value]"<Shockburst Shards>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Galvanic Rounds"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Galvanic Rounds"
+	[tag]"name RU"	[value]"<Galvanic Rounds>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Ammo Conservation III"
+	[tag]"name RU"	[value]"<Ammo Conservation III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Measured Ammo Conservation"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Measured Ammo Conservation"
+	[tag]"name RU"	[value]"<Measured Ammo Conservation>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -6924,19 +7759,19 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Fresh Clip"
-	[tag]"name RU"	[value]"<Fresh Clip>"
+	[tag]"name EN"	[value]"Fresh Clip I"
+	[tag]"name RU"	[value]"<Fresh Clip I>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
 	
 	
-	
-	
-	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"		[value]"Support Gems"
 	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Fresh Clip I"
+	[tag]"renamed to"	[value]"Fresh Clip"
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
 	
 	
 	
@@ -6950,8 +7785,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Fresh Clip I"
-	[tag]"name RU"	[value]"<Fresh Clip I>"
+	[tag]"name EN"	[value]"Fresh Clip"
+	[tag]"name RU"	[value]"<Fresh Clip>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -6959,8 +7794,8 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"	[value]"Support Gems"
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"		[value]"Support Gems"
 	
 	
 	
@@ -6969,6 +7804,18 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -6986,6 +7833,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Rapid Clip"
+	
 	
 	
 
@@ -6993,6 +7843,100 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Rapid Clip"
+	[tag]"name RU"	[value]"<Rapid Clip>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Mirage Archer"
+	[tag]"name RU"	[value]"<Mirage Archer>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Projected Mirage"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Projected Mirage"
+	[tag]"name RU"	[value]"<Projected Mirage>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
 	
 	
 	
@@ -7159,32 +8103,6 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Upheaval"
-	[tag]"name RU"	[value]"<Upheaval>"
-
-	[tag]"icon path"	[value]"SuppotGem(PoE2)"
-	[tag]"base class"	[value]"Support Gems"
-	
-	
-	
-	
-	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"		[value]"Support Gems"
-	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Upheaval I"
-	
-	
-	
-
-	[tag]"item width"	[value]"1"
-	[tag]"item height"	[value]"1"
-
-	[tag]"worth"	[value]"Trash"
-	
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
 	[tag]"name EN"	[value]"Upheaval I"
 	[tag]"name RU"	[value]"<Upheaval I>"
 
@@ -7197,6 +8115,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Upheaval"
+	
 	
 	
 
@@ -7209,8 +8130,69 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
+	[tag]"name EN"	[value]"Upheaval"
+	[tag]"name RU"	[value]"<Upheaval>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"		[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
 	[tag]"name EN"	[value]"Upheaval II"
 	[tag]"name RU"	[value]"<Upheaval II>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Seismic Upheaval"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Seismic Upheaval"
+	[tag]"name RU"	[value]"<Seismic Upheaval>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -8338,12 +9320,50 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Bidding III"
 	[tag]"name RU"	[value]"<Bidding III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Master's Will"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Master's Will"
+	[tag]"name RU"	[value]"<Master's Will>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -8727,8 +9747,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Profanity"
-	[tag]"name RU"	[value]"<Profanity>"
+	[tag]"name EN"	[value]"Profanity I"
+	[tag]"name RU"	[value]"<Profanity I>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -8736,10 +9756,11 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"		[value]"Support Gems"
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
 	[tag]"item tag"		[value]"Renamed item"
-	[tag]"renamed to"	[value]"Profanity I"
+	[tag]"renamed to"	[value]"Profanity"
 	
 	
 	
@@ -8753,8 +9774,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Profanity I"
-	[tag]"name RU"	[value]"<Profanity I>"
+	[tag]"name EN"	[value]"Profanity"
+	[tag]"name RU"	[value]"<Profanity>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -8762,8 +9783,8 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
-	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"	[value]"Support Gems"
+	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"		[value]"Support Gems"
 	
 	
 	
@@ -8772,6 +9793,18 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -8789,6 +9822,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Pervasive Profanity"
+	
 	
 	
 
@@ -8796,6 +9832,237 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Pervasive Profanity"
+	[tag]"name RU"	[value]"<Pervasive Profanity>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Flamepierce"
+	[tag]"name RU"	[value]"<Flamepierce>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Innocence's Ambition"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Innocence's Ambition"
+	[tag]"name RU"	[value]"<Innocence's Ambition>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Freezefork"
+	[tag]"name RU"	[value]"<Freezefork>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Sin's Lament"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Sin's Lament"
+	[tag]"name RU"	[value]"<Sin's Lament>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Ambrosia"
+	[tag]"name RU"	[value]"<Ambrosia>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Ambrosia I"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Ambrosia I"
+	[tag]"name RU"	[value]"<Ambrosia I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	
@@ -9225,6 +10492,75 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
+	[tag]"name EN"	[value]"Remnant Potency I"
+	[tag]"name RU"	[value]"<Remnant Potency I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Remnant Potency"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Remnant Potency"
+	[tag]"name RU"	[value]"<Remnant Potency>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
 	[tag]"name EN"	[value]"Interlude"
 	[tag]"name RU"	[value]"<Interlude>"
 
@@ -9247,29 +10583,18 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Remnant Potency I"
-	[tag]"name RU"	[value]"<Remnant Potency I>"
-
-	[tag]"icon path"	[value]"SuppotGem(PoE2)"
-	[tag]"base class"	[value]"Support Gems"
 	
 	
 	
 	
-	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
-	[tag]"item tag"	[value]"Support Gems"
 	
 	
 	
-
-	[tag]"item width"	[value]"1"
-	[tag]"item height"	[value]"1"
-
-	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -9287,6 +10612,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Remnant Resonance"
+	
 	
 	
 
@@ -9294,6 +10622,44 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Remnant Resonance"
+	[tag]"name RU"	[value]"<Remnant Resonance>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -10390,12 +11756,48 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Refraction III"
 	[tag]"name RU"	[value]"<Refraction III>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Subjugation"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Subjugation"
+	[tag]"name RU"	[value]"<Subjugation>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -10413,6 +11815,8 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
 	
 	
 	
@@ -11027,12 +12431,42 @@ ADD_NEW_DATA_ENTITY
 	
 	
 	
+	
+	
+	
 ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"	[value]"Living Lightning"
 	[tag]"name RU"	[value]"<Living Lightning>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Living Lightning I"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Living Lightning I"
+	[tag]"name RU"	[value]"<Living Lightning I>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -11050,6 +12484,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+	
+	
 	
 	
 	
@@ -11492,6 +12929,9 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
 	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Durability I"
+	
 	
 	
 
@@ -11499,6 +12939,543 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 
 	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Durability I"
+	[tag]"name RU"	[value]"<Durability I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Mark of Siphoning"
+	[tag]"name RU"	[value]"<Mark of Siphoning>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Mark of Siphoning I"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Mark of Siphoning I"
+	[tag]"name RU"	[value]"<Mark of Siphoning I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Thrill of the Kill"
+	[tag]"name RU"	[value]"<Thrill of the Kill>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Thrill of the Kill I"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Thrill of the Kill I"
+	[tag]"name RU"	[value]"<Thrill of the Kill I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Accelerated Growth II"
+	[tag]"name RU"	[value]"<Accelerated Growth II>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Malignant Growth"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Malignant Growth"
+	[tag]"name RU"	[value]"<Malignant Growth>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Fan The Flames"
+	[tag]"name RU"	[value]"<Fan The Flames>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Fan The Flames I"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Fan The Flames I"
+	[tag]"name RU"	[value]"<Fan The Flames I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Empowered Sparks I"
+	[tag]"name RU"	[value]"<Empowered Sparks I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Charged Sparks"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Charged Sparks"
+	[tag]"name RU"	[value]"<Charged Sparks>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Empowered Sparks II"
+	[tag]"name RU"	[value]"<Empowered Sparks II>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Polar Sparks"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Polar Sparks"
+	[tag]"name RU"	[value]"<Polar Sparks>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Practical Magic I"
+	[tag]"name RU"	[value]"<Practical Magic I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Practical Magic"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Practical Magic"
+	[tag]"name RU"	[value]"<Practical Magic>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Nova Projectiles II"
+	[tag]"name RU"	[value]"<Nova Projectiles II>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Burst Nova"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Burst Nova"
+	[tag]"name RU"	[value]"<Burst Nova>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
 	
 	
 	
@@ -11682,6 +13659,10 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	
 	
 	
@@ -13614,8 +15595,37 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"item tag"		[value]"Introduced: Rise of the Abyssals League"
 	[tag]"item tag"		[value]"Support Gems"
+	
 	[tag]"item tag"		[value]"Renamed item"
 	[tag]"renamed to"	[value]"Mark for Death"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Mark for Death"
+	[tag]"name RU"	[value]"<Mark for Death>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Mark for Death I"
 	
 	
 	
@@ -13629,8 +15639,69 @@ ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Mark for Death"
-	[tag]"name RU"	[value]"<Mark for Death>"
+	[tag]"name EN"	[value]"Mark for Death I"
+	[tag]"name RU"	[value]"<Mark for Death I>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Inhibitor"
+	[tag]"name RU"	[value]"<Inhibitor>"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	
+	
+	
+	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
+	[tag]"item tag"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Charge Inhibitor"
+	
+	
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Charge Inhibitor"
+	[tag]"name RU"	[value]"<Charge Inhibitor>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"
@@ -15562,6 +17633,59 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"name EN"	[value]"Minion Splash II"
 	[tag]"name RU"	[value]"Удар по площади приспешников II"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Support Gems"
+	
+	
+	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+		
+	
+	
+		
+		
+		
+		
+	#STUN
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Stun III"
+	[tag]"name RU"	[value]"Оглушение III"
+
+	[tag]"icon path"	[value]"SuppotGem(PoE2)"
+	[tag]"base class"	[value]"Support Gems"
+	
+	[tag]"item tag"		[value]"Support Gems"
+	
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Relentless Stun"
+	
+	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+	
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+
+	[tag]"worth"	[value]"Trash"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Relentless Stun"
+	[tag]"name RU"	[value]"<Relentless Stun>"
 
 	[tag]"icon path"	[value]"SuppotGem(PoE2)"
 	[tag]"base class"	[value]"Support Gems"

@@ -12,7 +12,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Обшарпанный ростовой щит"
 
 	[tag]"icon path"	[value]"SplinteredTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -39,7 +39,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Расписной ростовой щит"
 
 	[tag]"icon path"	[value]"PaintedTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -67,7 +67,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Окованный ростовой щит"
 
 	[tag]"icon path"	[value]"BracedTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -96,7 +96,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Баррикадный ростовой щит"
 
 	[tag]"icon path"	[value]"BarricadeTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -125,7 +125,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Тотемный ростовой щит"
 
 	[tag]"icon path"	[value]"EffigialTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -153,7 +153,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Крепостной ростовой щит"
 
 	[tag]"icon path"	[value]"RampartTowertShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -181,7 +181,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Геральдический ростовой щит"
 
 	[tag]"icon path"	[value]"HeraldricTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -209,7 +209,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Каменный ростовой щит"
 
 	[tag]"icon path"	[value]"StoneTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -237,7 +237,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Закалённый ростовой щит"
 
 	[tag]"icon path"	[value]"CrucibleTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -267,7 +267,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Ростовой щит предков"
 
 	[tag]"icon path"	[value]"AncestorTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -314,6 +314,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -344,6 +348,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -376,6 +384,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -389,7 +401,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Царский ростовой щит"
 
 	[tag]"icon path"	[value]"BracedTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -420,7 +432,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Крепостной ростовой щит"
 
 	[tag]"icon path"	[value]"RampartTowertShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -452,7 +464,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Ростовой щит ваал"
 
 	[tag]"icon path"	[value]"StoneTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -482,7 +494,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Ростовой щит Тахоа"
 
 	[tag]"icon path"	[value]"UndefinedShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -501,7 +513,66 @@ ADD_NEW_DATA_ENTITY
 	[tag]"defence type"		[value]"Armour"
 
 	[tag]"worth"	[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
 
+	[tag]"name EN"	[value]"Phalanx Tower Shield"
+	[tag]"name RU"	[value]"Ростовой щит фаланги"
+
+	[tag]"icon path"	[value]"SplinteredTowerShield"
+	[tag]"base class"	[value]"Tower Shields"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"26%"
+	[tag]"base armour min"	[value]"125"
+	[tag]"base armour max"	[value]"125"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.03"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 52, 95 Str"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+	
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour"
+
+	[tag]"worth"	[value]"Trash"
+
+
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Defiant Tower Shield"
+	[tag]"name RU"	[value]"Непокорный ростовой щит"
+
+	[tag]"icon path"	[value]"SplinteredTowerShield"
+	[tag]"base class"	[value]"Tower Shields"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"26%"
+	[tag]"base armour min"	[value]"137"
+	[tag]"base armour max"	[value]"137"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.03"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 58, 106 Str"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+
+	[tag]"usability"		[value]"Popular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour"
+
+	[tag]"base family"	[value]"Basic"
+	[tag]"DAE tier"		[value]"Default"
+
+	[tag]"worth"	[value]"Trash"
 
 
 
@@ -528,7 +599,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Ростовой щит из чёрной стали"
 
 	[tag]"icon path"	[value]"SplinteredTowerShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Tower Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"26%"
@@ -570,67 +641,10 @@ ADD_NEW_DATA_ENTITY
 	
 	
 
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Phalanx Tower Shield"
-	[tag]"name RU"	[value]"Ростовой щит фаланги"
-
-	[tag]"icon path"	[value]"SplinteredTowerShield"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"26%"
-	[tag]"base armour min"	[value]"125"
-	[tag]"base armour max"	[value]"125"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.03"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 52, 95 Str"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
 
 
 
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Defiant Tower Shield"
-	[tag]"name RU"	[value]"Непокорный ростовой щит"
-
-	[tag]"icon path"	[value]"SplinteredTowerShield"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"26%"
-	[tag]"base armour min"	[value]"137"
-	[tag]"base armour max"	[value]"137"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.03"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 58, 106 Str"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
 	
 	
 	
@@ -1081,7 +1095,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Тарджет из твёрдой древесины"
 
 	[tag]"icon path"	[value]"HardwoodTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1110,7 +1124,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Отделанный мехом тарджет"
 
 	[tag]"icon path"	[value]"PelageTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1140,7 +1154,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Тарджет с заклёпками"
 
 	[tag]"icon path"	[value]"StuddedTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1170,7 +1184,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Тарджет с полумесяцем"
 
 	[tag]"icon path"	[value]"CrescentTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1200,7 +1214,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Рельефный тарджет"
 
 	[tag]"icon path"	[value]"ChiseledTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1230,7 +1244,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Украшенный перьями тарджет"
 
 	[tag]"icon path"	[value]"FeatheredTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1260,7 +1274,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Многослойный тарджет"
 
 	[tag]"icon path"	[value]"SrtatifiedTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -1292,7 +1306,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Резной тарджет"
 
 	[tag]"icon path"	[value]"CarvedTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -1314,6 +1328,103 @@ ADD_NEW_DATA_ENTITY
 	[tag]"defence type"		[value]"Armour/Evasion"
 
 	[tag]"worth"	[value]"Trash"
+
+
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Mosaic Targe"
+	[tag]"name RU"	[value]"Мозаичный тарджет"
+
+	[tag]"icon path"	[value]"MosaicTarge"
+	[tag]"base class"	[value]"Targes"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"25%"
+	[tag]"base armour min"	[value]"69"
+	[tag]"base armour max"	[value]"69"
+	[tag]"base evasion min"	[value]"62"
+	[tag]"base evasion max"	[value]"62"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 52, 53 Str, 53 Dex"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour/Evasion"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour/Evasion"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Aureate Targe"
+	[tag]"name RU"	[value]"Золочёный тарджет"
+
+	[tag]"icon path"	[value]"AureateTarge"
+	[tag]"base class"	[value]"Targes"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"25%"
+	[tag]"base armour min"	[value]"74"
+	[tag]"base armour max"	[value]"74"
+	[tag]"base evasion min"	[value]"68"
+	[tag]"base evasion max"	[value]"68"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 57, 58 Str, 58 Dex"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour/Evasion"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Grand Targe"
+	[tag]"name RU"	[value]"Великолепный тарджет"
+
+	[tag]"icon path"	[value]"GrandTarge"
+	[tag]"base class"	[value]"Shields"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"25%"
+	[tag]"base armour min"	[value]"84"
+	[tag]"base armour max"	[value]"84"
+	[tag]"base evasion min"	[value]"76"
+	[tag]"base evasion max"	[value]"76"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 65, 65 Str, 65 Dex"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+
+	[tag]"base family"	[value]"Basic"
+	[tag]"DAE tier"		[value]"Default"
+
+	[tag]"worth"	[value]"Trash"
+
+
 
 
 #T9
@@ -1343,6 +1454,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1375,6 +1490,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1407,6 +1526,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/Evasion"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -1421,7 +1544,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Тарджет на меху мамонта"
 
 	[tag]"icon path"	[value]"PelageTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1455,7 +1578,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Барочный тарджет"
 
 	[tag]"icon path"	[value]"CrescentTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1488,7 +1611,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Парящий тарджет"
 
 	[tag]"icon path"	[value]"FeatheredTarge"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -1520,7 +1643,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Золотой тарджет"
 
 	[tag]"icon path"	[value]"UndefinedShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Targes"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -1554,103 +1677,7 @@ ADD_NEW_DATA_ENTITY
 	
 	
 
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Mosaic Targe"
-	[tag]"name RU"	[value]"Мозаичный тарджет"
-
-	[tag]"icon path"	[value]"MosaicTarge"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"25%"
-	[tag]"base armour min"	[value]"69"
-	[tag]"base armour max"	[value]"69"
-	[tag]"base evasion min"	[value]"62"
-	[tag]"base evasion max"	[value]"62"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 52, 53 Str, 53 Dex"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
-
-
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Aureate Targe"
-	[tag]"name RU"	[value]"Золочёный тарджет"
-
-	[tag]"icon path"	[value]"AureateTarge"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"25%"
-	[tag]"base armour min"	[value]"74"
-	[tag]"base armour max"	[value]"74"
-	[tag]"base evasion min"	[value]"68"
-	[tag]"base evasion max"	[value]"68"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 57, 58 Str, 58 Dex"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
-
-
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Grand Targe"
-	[tag]"name RU"	[value]"Великолепный тарджет"
-
-	[tag]"icon path"	[value]"GrandTarge"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"25%"
-	[tag]"base armour min"	[value]"84"
-	[tag]"base armour max"	[value]"84"
-	[tag]"base evasion min"	[value]"76"
-	[tag]"base evasion max"	[value]"76"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 65, 65 Str, 65 Dex"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
 
 
 #DISABLED
@@ -2162,7 +2189,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Крашеный гербовый щит"
 
 	[tag]"icon path"	[value]"BlazonCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2194,7 +2221,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит с символикой"
 
 	[tag]"icon path"	[value]"SigilCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2226,7 +2253,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит с эмблемой"
 
 	[tag]"icon path"	[value]"EmblemCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2258,7 +2285,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Звенящий гербовый щит"
 
 	[tag]"icon path"	[value]"JinglingCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2290,7 +2317,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит сектанта"
 
 	[tag]"icon path"	[value]"SectarianCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2324,7 +2351,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит знамения"
 
 	[tag]"icon path"	[value]"OmenCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2354,7 +2381,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Неуступчивый гербовый щит"
 
 	[tag]"icon path"	[value]"WaywardCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -2390,7 +2417,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит провидца"
 
 	[tag]"icon path"	[value]"UndefinedShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -2413,6 +2440,98 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"worth"	[value]"Trash"
 
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Stoic Crest Shield"
+	[tag]"name RU"	[value]"Гербовый щит стоика"
+
+	[tag]"icon path"	[value]"BlazonCrestShield"
+	[tag]"base class"	[value]"Crest Shields"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"25%"
+	[tag]"base armour min"	[value]"69"
+	[tag]"base armour max"	[value]"69"
+	[tag]"base energy shield min"	[value]"24"
+	[tag]"base energy shield max"	[value]"24"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 52, 53 Str, 53 Int"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour/ES"
+
+	[tag]"worth"	[value]"Trash"
+
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Empyreal Crest Shield"
+	[tag]"name RU"	[value]"Небесный гербовый щит"
+
+	[tag]"icon path"	[value]"BlazonCrestShield"
+	[tag]"base class"	[value]"Crest Shields"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"25%"
+	[tag]"base armour min"	[value]"74"
+	[tag]"base armour max"	[value]"74"
+	[tag]"base energy shield min"	[value]"26"
+	[tag]"base energy shield max"	[value]"26"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 57, 58 Str, 58 Int"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour/ES"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
+
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"	[value]"Deified Crest Shield"
+	[tag]"name RU"	[value]"Гербовый щит божества"
+
+	[tag]"icon path"	[value]"BlazonCrestShield"
+	[tag]"base class"	[value]"Crest Shields"
+
+
+	[tag]"UNDEFINED[Block chance]"	[value]"25%"
+	[tag]"base armour min"	[value]"84"
+	[tag]"base armour max"	[value]"84"
+	[tag]"base energy shield min"	[value]"29"
+	[tag]"base energy shield max"	[value]"29"
+	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
+	[tag]"UNDEFINED[Requires]"	[value]"Level 65, 65 Str, 65 Int"
+	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"
+	
+	[tag]"usability"		[value]"Unpopular"
+	[tag]"drop source"		[value]"Global drop"
+	[tag]"defence type"		[value]"Armour/ES"
+
+	[tag]"worth"	[value]"Trash"
+	
+	
 
 
 #T9
@@ -2442,6 +2561,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -2474,6 +2597,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -2503,6 +2630,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"usability"		[value]"Unpopular"
 	[tag]"drop source"		[value]"Global drop"
 	[tag]"defence type"		[value]"Armour/ES"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"worth"	[value]"Trash"
 
@@ -2516,7 +2647,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Затейливый гербовый щит"
 
 	[tag]"icon path"	[value]"SigilCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2550,7 +2681,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит Сехемы"
 
 	[tag]"icon path"	[value]"JinglingCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2582,7 +2713,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит ваал"
 
 	[tag]"icon path"	[value]"OmenCrestShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"UNDEFINED[Block chance]"	[value]"25%"
@@ -2614,7 +2745,7 @@ ADD_NEW_DATA_ENTITY
 	[tag]"name RU"	[value]"Гербовый щит из чёрной стали"
 
 	[tag]"icon path"	[value]"UndefinedShield"
-	[tag]"base class"	[value]"Shields"
+	[tag]"base class"	[value]"Crest Shields"
 
 
 	[tag]"item tag"	[value]"Introduced: Rise of the Abyssals League"
@@ -2685,105 +2816,9 @@ ADD_NEW_DATA_ENTITY
 
 
 
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
 
-	[tag]"name EN"	[value]"Stoic Crest Shield"
-	[tag]"name RU"	[value]"Гербовый щит стоика"
-
-	[tag]"icon path"	[value]"BlazonCrestShield"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"25%"
-	[tag]"base armour min"	[value]"69"
-	[tag]"base armour max"	[value]"69"
-	[tag]"base energy shield min"	[value]"24"
-	[tag]"base energy shield max"	[value]"24"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 52, 53 Str, 53 Int"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
-
-
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Empyreal Crest Shield"
-	[tag]"name RU"	[value]"Небесный гербовый щит"
-
-	[tag]"icon path"	[value]"BlazonCrestShield"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"25%"
-	[tag]"base armour min"	[value]"74"
-	[tag]"base armour max"	[value]"74"
-	[tag]"base energy shield min"	[value]"26"
-	[tag]"base energy shield max"	[value]"26"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 57, 58 Str, 58 Int"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
-	
 	
 
-#DISABLED
-ADD_NEW_DATA_ENTITY
-	[tag]"data type"	[value]"Game item"
-	[tag]"exist for"	[value]"PoE2"
-
-	[tag]"name EN"	[value]"Deified Crest Shield"
-	[tag]"name RU"	[value]"Гербовый щит божества"
-
-	[tag]"icon path"	[value]"BlazonCrestShield"
-	[tag]"base class"	[value]"Shields"
-
-
-	[tag]"UNDEFINED[Block chance]"	[value]"25%"
-	[tag]"base armour min"	[value]"84"
-	[tag]"base armour max"	[value]"84"
-	[tag]"base energy shield min"	[value]"29"
-	[tag]"base energy shield max"	[value]"29"
-	[tag]"UNDEFINED[Base Movement Speed]"	[value]"-0.015"
-	[tag]"UNDEFINED[Requires]"	[value]"Level 65, 65 Str, 65 Int"
-	[tag]"UNDEFINED[Grants Skill]"	[value]"Raise Shield"
-	
-	[tag]"item tag"		[value]"Deleted"
-	[tag]"item tag"		[value]"Deleted in Rise of the Abyssals"
-
-	[tag]"item width"	[value]"2"
-	[tag]"item height"	[value]"3"
-
-	[tag]"base family"	[value]"Basic"
-	[tag]"DAE tier"		[value]"Default"
-
-	[tag]"worth"	[value]"Trash"
-	
 
 
 

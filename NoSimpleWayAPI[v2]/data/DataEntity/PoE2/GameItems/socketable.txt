@@ -656,6 +656,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item tag"		[value]"Introduced: Dawn of the Hunt league"
 
 	[tag]"rune type"	[value]"Lesser"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
@@ -681,6 +685,10 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
 	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
+	
 	[tag]"worth"		[value]"Moderate"
 	
 		
@@ -702,6 +710,10 @@ ADD_NEW_DATA_ENTITY
 
 	[tag]"item width"	[value]"1"
 	[tag]"item height"	[value]"1"
+	
+	[tag]"item tag"		[value]"Deleted"
+	[tag]"item tag"		[value]"Deleted in Conquerors of Wraeclast"
+	
 	
 	[tag]"worth"		[value]"Rare"
 	
@@ -4855,12 +4867,47 @@ ADD_NEW_DATA_ENTITY
 	
 	[tag]"worth"		[value]"Rare"
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Rune of Acrobatics"
 	[tag]"name RU"		[value]"Руна акробатики"
+
+	[tag]"icon path"	[value]"RuneOfAcrobatics"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Rune of Liberation"
+
+	[tag]"rune type"	[value]"Default"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Rune of Liberation"
+	[tag]"name RU"		[value]"Руна освобождения"
 
 	[tag]"icon path"	[value]"RuneOfAcrobatics"
 	[tag]"base class"	[value]"Augment"
@@ -4873,6 +4920,14 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 	
 	[tag]"worth"		[value]"Rare"
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
@@ -5467,12 +5522,42 @@ ADD_NEW_DATA_ENTITY
 	[tag]"worth"		[value]"Rare"
 	
 	
+	
+	
+	
+	
+	
+	
+	
+	
 	ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Legacy of Horns of Bynden"
 	[tag]"name RU"		[value]"Наследие Рогов Биндена"
+
+	[tag]"icon path"	[value]"LegacyOfHornsOfBynden"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Legacy of Horns of Brynden"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Horns of Brynden"
+	[tag]"name RU"		[value]"<Legacy of Horns of Brynden>"
 
 	[tag]"icon path"	[value]"LegacyOfHornsOfBynden"
 	[tag]"base class"	[value]"Augment"
@@ -5485,6 +5570,18 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 	
 	[tag]"worth"		[value]"Rare"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	ADD_NEW_DATA_ENTITY
@@ -6468,12 +6565,46 @@ ADD_NEW_DATA_ENTITY
 	[tag]"worth"		[value]"Rare"
 	
 	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	ADD_NEW_DATA_ENTITY
 	[tag]"data type"	[value]"Game item"
 	[tag]"exist for"	[value]"PoE2"
 
 	[tag]"name EN"		[value]"Legacy of A Worthy Foe"
 	[tag]"name RU"		[value]"Наследие Достойного противника"
+
+	[tag]"icon path"	[value]"LegacyOfAWorthyFoe"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Legacy of Eyes of the Runefather"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Eyes of the Runefather"
+	[tag]"name RU"		[value]"<Legacy of Eyes of the Runefather>"
 
 	[tag]"icon path"	[value]"LegacyOfAWorthyFoe"
 	[tag]"base class"	[value]"Augment"
@@ -6486,6 +6617,18 @@ ADD_NEW_DATA_ENTITY
 	[tag]"item height"	[value]"1"
 	
 	[tag]"worth"		[value]"Rare"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	ADD_NEW_DATA_ENTITY
@@ -6539,6 +6682,242 @@ ADD_NEW_DATA_ENTITY
 	[tag]"base class"	[value]"Augment"
 	
 	[tag]"item tag"		[value]"Introduced: Return of the Ancients"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Seske's Spoon"
+	[tag]"name RU"		[value]"<Legacy of Seske's Spoon>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Ervig's Cane"
+	[tag]"name RU"		[value]"<Legacy of Ervig's Cane>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Gatecrasher"
+	[tag]"name RU"		[value]"<Legacy of Gatecrasher>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Soul Core of Vizoma"
+	[tag]"name RU"		[value]"<Soul Core of Vizoma>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Winter's Bite"
+	[tag]"name RU"		[value]"<Legacy of Winter's Bite>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Shiversting"
+	[tag]"name RU"		[value]"<Legacy of Shiversting>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Greentusk"
+	[tag]"name RU"		[value]"<Legacy of Greentusk>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Bluetongue"
+	[tag]"name RU"		[value]"<Legacy of Bluetongue>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Redbeak"
+	[tag]"name RU"		[value]"<Legacy of Redbeak>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of Aegis Aurora"
+	[tag]"name RU"		[value]"<Legacy of Aegis Aurora>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
+
+	[tag]"rune type"	[value]"Unique"
+
+	[tag]"item width"	[value]"1"
+	[tag]"item height"	[value]"1"
+	
+	[tag]"worth"		[value]"Rare"
+	
+	ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Legacy of The Fallen Formation"
+	[tag]"name RU"		[value]"<Legacy of The Fallen Formation>"
+
+	[tag]"icon path"	[value]"LegacyOfFacebreaker"
+	[tag]"base class"	[value]"Augment"
+	
+	[tag]"item tag"		[value]"Introduced: Conquerors of Wraeclast"
 
 	[tag]"rune type"	[value]"Unique"
 

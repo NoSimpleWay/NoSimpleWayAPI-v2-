@@ -1,0 +1,661 @@
+#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Montante"
+	[tag]"name RU"		[value]"Монтанте"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Ornate Longsword"
+	[tag]"name RU"		[value]"Украшенный длинный меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Holy Longsword"
+	[tag]"name RU"		[value]"Священный длинный меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Tyrant Blade"
+	[tag]"name RU"		[value]"Клинок тирана"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Covetous Blade"
+	[tag]"name RU"		[value]"Клинок алчности"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Cursed Blade"
+	[tag]"name RU"		[value]"Проклятый клинок"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Primordial Blade"
+	[tag]"name RU"		[value]"Древний клинок"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Greatsword"
+	[tag]"name RU"		[value]"Большой меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Ancestral Sword"
+	[tag]"name RU"		[value]"Меч предков"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Corroded Longsword"
+	[tag]"name RU"		[value]"Заржавелый клинок"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Bastard Sword"
+	[tag]"name RU"		[value]"Клинок бастарда"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Vampiric Longsword"
+	[tag]"name RU"		[value]"Длинный меч вампира"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Rippled Longsword"
+	[tag]"name RU"		[value]"Волнистый длинный меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Ritual Sword"
+	[tag]"name RU"		[value]"Ритуальынй клинок"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Arced Blade"
+	[tag]"name RU"		[value]"Изогнутый клинок"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Flourished Longsword"
+	[tag]"name RU"		[value]"Украшенный длинный меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Saw Blade"
+	[tag]"name RU"		[value]"Меч-пила"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Arming Longsword"
+	[tag]"name RU"		[value]"Боевой длинный меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Claymore"
+	[tag]"name RU"		[value]"Клэймор"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Twilight Longsword"
+	[tag]"name RU"		[value]"Клинок затмения"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Regalia Longsword"
+	[tag]"name RU"		[value]"Царский меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Dread Longsword"
+	[tag]"name RU"		[value]"Меч кошмаров"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Khanda"
+	[tag]"name RU"		[value]"Кханда"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Flamberge"
+	[tag]"name RU"		[value]"Фламберг"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Hungering Longsword"
+	[tag]"name RU"		[value]"Алчный меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Lithe Blade"
+	[tag]"name RU"		[value]"Гибкий клинок"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	#T??
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Balanced Longsword"
+	[tag]"name RU"		[value]"Сбалансированный клинок"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	#T??
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Ancient Greatblade"
+	[tag]"name RU"		[value]"Древний большой меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+	
+	
+	
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Ancient Greatblade"
+	[tag]"name RU"		[value]"Древний большой меч"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+	
+	[tag]"item tag"		[value]"Renamed item"
+	[tag]"renamed to"	[value]"Chieftain Sword"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
+ADD_NEW_DATA_ENTITY
+	[tag]"data type"	[value]"Game item"
+	[tag]"exist for"	[value]"PoE2"
+
+	[tag]"name EN"		[value]"Chieftain Sword"
+	[tag]"name RU"		[value]"Меч вождя"
+
+	[tag]"icon path"	[value]"War_Sword_inventory_icon"
+	[tag]"base class"	[value]"Two Hand Swords"
+
+	[tag]"item tag"		[value]"World drop"
+
+	[tag]"item width"	[value]"2"
+	[tag]"item height"	[value]"3"	
+	
+	[tag]"usability"	[value]"Unpopular"
+	[tag]"drop source"	[value]"Global drop"
+
+	[tag]"worth"		[value]"Trash"
+	
